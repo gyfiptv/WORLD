@@ -9333,13 +9333,12 @@ http://168.228.44.241:9997/play/a086/index.m3u8
 http://168.228.44.241:9997/play/a087/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a088 RNH TV HN | LAT 720ᴾ
 http://168.228.44.241:9997/play/a088/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇺🇸a092 ESPN 4 | MX LAT 1080ᴾ
 http://168.228.44.241:9997/play/a092/index.m3u8
 
 
-
-
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01m PASIONES | 1080ᴾ
+http://168.228.44.241:9997/play/a01m/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a06a TV AZTECA CLIC | MX 1080ᴾ
@@ -9723,6 +9722,84 @@ http://181.78.211.244:8005/play/a09g/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a09z CARTOON NETWORK | LATAM 480ᴾ
 http://181.78.211.244:8005/play/a09z/index.m3u8
 
+
+
+
+
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",✝️ᴱᴺᴸᴬᶜᴱᴛv🇪🇸 ᴛvᴾᴸᵁˢ 🇺🇸  🌐🌎⭐ 01ᵀᵛ📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸 ⭐🌎🌐
+https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",✝️ᴱˣᵀᴿᴱᴹᴬᴛv🇪🇸  181.119.177 📺✝🙏🏻Reload PLAYLIST Daily🙏🏻✝🎦
+http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a010 HBO FAMILY | CENTAM 1080ᴾ
+http://181.119.177.253:8000/play/a010/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a011 HBO XTREME | CENTAM 1080ᴾ
+http://181.119.177.253:8000/play/a011/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a013 GUATEVISION | GT CENTAM 480ᴾ
+http://181.119.177.253:8000/play/a013/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a015 TA TELEANTILLAS CANAL 10 | RD CENTAM 1080ᴾ
+http://181.119.177.253:8000/play/a015/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a017 TELESISTEMA CANAL 11 | RD CENTAM 480ᴾ
+http://181.119.177.253:8000/play/a017/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a018 NICAVISION CANAL 12 | NI CENTAM 1080ᴾ
+http://181.119.177.253:8000/play/a018/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a020 HISTORY | CENTAM 1080ᴾ
+http://181.119.177.253:8000/play/a020/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a022 ESPN 4 | CENTAM 1080ᴾ
+http://181.119.177.253:8000/play/a020/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a033 TRECEVISION 13 | GT CENTAM 480ᴾ
+http://181.119.177.253:8000/play/a033/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a034 TELEONCE 11 | GT CENTAM 480ᴾ
+http://181.119.177.253:8000/play/a034/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a035 CANAL 11 REPRETEL | CR CENTAM 480ᴾ
+http://181.119.177.253:8000/play/a035/index.m3u8
+
+
+
+
+
+
+
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a03a GOURMET | CENTAM 480ᴾ
+http://181.119.177.253:8000/play/a03a/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a03b SUN | CENTAM 480ᴾ
+http://181.119.177.253:8000/play/a03b/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a03c AYM SPORTS | CENTAM 480ᴾ
+http://181.119.177.253:8000/play/a03c/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a03d CLARO MUSICA | CENTAM 480ᴾ
+http://181.119.177.253:8000/play/a03d/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a03f HTV | CENTAM 480ᴾ
+http://181.119.177.253:8000/play/a03f/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a03g GOLDEN | CENTAM 480ᴾ
+http://181.119.177.253:8000/play/a03g/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a03h TCM | CENTAM 480ᴾ
+http://181.119.177.253:8000/play/a03h/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a03i MC | CENTAM 480ᴾ
+http://181.119.177.253:8000/play/a03i/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a03j ESNE | CENTAM 480ᴾ
+http://181.119.177.253:8000/play/a03j/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a03l CANAL ANTIGUA | GT CENTAM 480ᴾ
+http://181.119.177.253:8000/play/a03l/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a03m TV AZTECA GUATE | GT CENTAM 480ᴾ
+http://181.119.177.253:8000/play/a03m/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a03n CANAL 7 | GT CENTAM 480ᴾ
+http://181.119.177.253:8000/play/a03n/index.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a03o CANAL 3 | GT CENTAM 480ᴾ
+http://181.119.177.253:8000/play/a03o/index.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a03s A&E | CENTAM 480ᴾ
+http://181.119.177.253:8000/play/a03s/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a03u DISCOVERY Animal Planet | CENTAM 480ᴾ
+http://181.119.177.253:8000/play/a03u/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a03w TLC | CENTAM 480ᴾ
+http://181.119.177.253:8000/play/a03w/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a03x STAR CHANNEL | CENTAM 480ᴾ
+http://181.119.177.253:8000/play/a03x/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a03z SONY CHANNEL | CENTAM 480ᴾ
+http://181.119.177.253:8000/play/a03z/index.m3u8
 
 
 
