@@ -3142,19 +3142,6 @@ https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",✝️ᴱˣᵀᴿᴱᴹᴬᴛv🇪🇸  38.250.174. 📺✝🙏🏻Reload PLAYLIST Daily🙏🏻✝🎦
 http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a005 L1 LIGA1 | PE LATAM 1080ᴾ (01)
-http://38.250.174.39:8199/play/a005/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a005 L1 LIGA1 | PE LATAM 1080ᴾ (02)
-http://38.250.174.39:8199/play/a005/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a005 L1 LIGA1 | PE LATAM 1080ᴾ (03)
-http://38.250.174.39:8199/play/a005/index.mpd
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a010 STUDIO UNIVERSAL | LATAM 1080ᴾ (01)
-http://38.250.174.39:8199/play/a010/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a010 STUDIO UNIVERSAL | LATAM 1080ᴾ (02)
-http://38.250.174.39:8199/play/a010/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a010 STUDIO UNIVERSAL | LATAM 1080ᴾ (03)
-http://38.250.174.39:8199/play/a010/index.mpd
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a012 A&E | LATAM 480ᴾ (01)
 http://38.250.174.39:8199/play/a012/index.m3u8
@@ -3163,13 +3150,6 @@ http://38.250.174.39:8199/play/a012/index.m4s
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a012 A&E | LATAM 480ᴾᴾ (03)
 http://38.250.174.39:8199/play/a012/index.mpd
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a017 AMERICA TELEVISION | PE LATAM ˢᴰ1080ᴾ (01)
-http://38.250.174.39:8199/play/a017/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a017 AMERICA TELEVISION | PE LATAM ˢᴰ1080ᴾ (02)
-http://38.250.174.39:8199/play/a017/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a017 AMERICA TELEVISION | PE LATAM ˢᴰ1080ᴾ (03)
-http://38.250.174.39:8199/play/a017/index.mpd
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a018 LATINA | PE LATAM ˢᴰ480ᴾ (01)
 http://38.250.174.39:8199/play/a018/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a018 LATINA | PE LATAM ˢᴰ480ᴾ (02)
@@ -3177,26 +3157,12 @@ http://38.250.174.39:8199/play/a018/index.m4s
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a018 LATINA | PE LATAM ˢᴰ480ᴾ (03)
 http://38.250.174.39:8199/play/a018/index.mpd
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a019 El 13 | CL LATAM ˢᴰ1080ᴾ (01)
-http://38.250.174.39:8199/play/a019/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a019 El 13 | CL LATAM ˢᴰ1080ᴾ (02)
-http://38.250.174.39:8199/play/a019/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a019 El 13 | CL LATAM ˢᴰ1080ᴾ (03)
-http://38.250.174.39:8199/play/a019/index.mpd
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a030 ENLACE | LATAM ˢᴰ480ᴾ (01)
 http://38.250.174.39:8199/play/a030/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a030 ENLACE | LATAM ˢᴰ480ᴾ (02)
 http://38.250.174.39:8199/play/a030/index.m4s
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a030 ENLACE | LATAM ˢᴰ480ᴾ (03)
 http://38.250.174.39:8199/play/a030/index.mpd
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a033 BETHEL | PE LATAM 1080ᴾ (01)
-http://38.250.174.39:8199/play/a033/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a033 BETHEL | PE LATAM 1080ᴾ (02)
-http://38.250.174.39:8199/play/a033/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a033 BETHEL | PE LATAM 1080ᴾ (03)
-http://38.250.174.39:8199/play/a033/index.mpd
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a037 DISCOVERY ANIMAL PLANET | LATAM ˢᴰ480ᴾ (01)
 http://38.250.174.39:8199/play/a037/index.m3u8
@@ -3211,13 +3177,6 @@ http://38.250.174.39:8199/play/a038/index.m3u8
 http://38.250.174.39:8199/play/a038/index.m4s
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a038 DISCOVERY CHANNEL | LATAM ˢᴰ480ᴾ (03)
 http://38.250.174.39:8199/play/a038/index.mpd
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a039 HISTORY | LATAM 1080ᴾ (01)
-http://38.250.174.39:8199/play/a039/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a039 HISTORY | LATAM 1080ᴾ (02)
-http://38.250.174.39:8199/play/a039/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a039 HISTORY | LATAM 1080ᴾᴾ (03)
-http://38.250.174.39:8199/play/a039/index.mpd
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a042 HBO SIGNATURE | LATAM ˢᴰ480ᴾ (01)
 http://38.250.174.39:8199/play/a042/index.m3u8
@@ -3296,69 +3255,6 @@ http://38.250.174.39:8199/play/a059/index.m4s
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a059 TCM | LATAM ˢᴰ480ᴾ (03)
 http://38.250.174.39:8199/play/a059/index.mpd
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a060 HBO | LATAM 1080ᴾ (01)
-http://38.250.174.39:8199/play/a060/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a060 HBO | LATAM 1080ᴾ (02)
-http://38.250.174.39:8199/play/a060/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a060 HBO | LATAM 1080ᴾ (03)
-http://38.250.174.39:8199/play/a060/index.mpd
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a062 MTV | LATAM 1080ᴾ (01)
-http://38.250.174.39:8199/play/a062/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a062 MTV | LATAM 1080ᴾ (02)
-http://38.250.174.39:8199/play/a062/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a062 MTV | LATAM 1080ᴾ (03)
-http://38.250.174.39:8199/play/a062/index.mpd
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a065 PASIONES | LATAM 1080ᴾ (01)
-http://38.250.174.39:8199/play/a065/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a065 PASIONES | LATAM 1080ᴾ (02)
-http://38.250.174.39:8199/play/a065/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a065 PASIONES | LATAM 1080ᴾ (03)
-http://38.250.174.39:8199/play/a065/index.mpd
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a066 TNT SPORTS PREMIUM | LATAM 1080ᴾ (01)
-http://38.250.174.39:8199/play/a066/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a066 TNT SPORTS PREMIUM | LATAM 1080ᴾ (02)
-http://38.250.174.39:8199/play/a066/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a066 TNT SPORTS PREMIUM | LATAM 1080ᴾ (03)
-http://38.250.174.39:8199/play/a066/index.mpd
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a067 HBO POP | LATAM 1080ᴾ (01)
-http://38.250.174.39:8199/play/a067/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a067 HBO POP | LATAM 1080ᴾ (02)
-http://38.250.174.39:8199/play/a067/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a067 HBO POP | LATAM 1080ᴾ (03)
-http://38.250.174.39:8199/play/a067/index.mpd
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a071 ESPN 7 | LATAM 720ᴾ (01)
-http://38.250.174.39:8199/play/a071/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a071 ESPN 7 | LATAM 720ᴾ (02)
-http://38.250.174.39:8199/play/a071/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a071 ESPN 7 | LATAM 720ᴾ (03)
-http://38.250.174.39:8199/play/a071/index.mpd
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a074 TNT SERIES | LATAM 1080ᴾ (01)
-http://38.250.174.39:8199/play/a074/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a074 TNT SERIES | LATAM 1080ᴾ (02)
-http://38.250.174.39:8199/play/a074/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a074 TNT SERIES | LATAM 1080ᴾ (03)
-http://38.250.174.39:8199/play/a074/index.mpd
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a075 A3S SERIES INT | LATAM 1080ᴾ (01)
-http://38.250.174.39:8199/play/a075/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a075 A3S SERIES INT | LATAM 1080ᴾ (02)
-http://38.250.174.39:8199/play/a075/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a075 A3S SERIES INT | LATAM 1080ᴾ (03)
-http://38.250.174.39:8199/play/a075/index.mpd
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a076 TNT SERIES | LATAM 1080ᴾ (01)
-http://38.250.174.39:8199/play/a076/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a076 TNT SERIES | LATAM 1080ᴾ (02)
-http://38.250.174.39:8199/play/a076/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a076 TNT SERIES | LATAM 1080ᴾ (03)
-http://38.250.174.39:8199/play/a076/index.mpd
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a077 UNIVERSAL PREMIERE | LATAM ˢᴰ480ᴾ (01)
 http://38.250.174.39:8199/play/a077/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a077 UNIVERSAL PREMIERE | LATAM ˢᴰ480ᴾ (02)
@@ -3396,100 +3292,6 @@ http://38.250.174.39:8199/play/a00j/index.m4s
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a00j D PELICULA | LATAM ˢᴰ480ᴾ (03)
 http://38.250.174.39:8199/play/a00j/index.mpd
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a00k TVN | LATAM 1080ᴾ (01)
-http://38.250.174.39:8199/play/a00k/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a00k TVN | LATAM 1080ᴾ (02)
-http://38.250.174.39:8199/play/a00k/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a00k TVN | LATAM 1080ᴾ (03)
-http://38.250.174.39:8199/play/a00k/index.mpd
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a00m PASIONES | LATAM 1080ᴾ (01)
-http://38.250.174.39:8199/play/a00m/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a00m PASIONES | LATAM 1080ᴾ (02)
-http://38.250.174.39:8199/play/a00m/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a00m PASIONES | LATAM 1080ᴾ (03)
-http://38.250.174.39:8199/play/a00m/index.mpd
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a00q El Trece | CL LATAM 1080ᴾ (01)
-http://38.250.174.39:8199/play/a00q/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a00q El Trece | CL LATAM 1080ᴾ (02)
-http://38.250.174.39:8199/play/a00q/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a00q El Trece | CL LATAM 1080ᴾ (03)
-http://38.250.174.39:8199/play/a00q/index.mpd
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a00u ESPN 5 | LATAM 720ᴾ (01)
-http://38.250.174.39:8199/play/a00u/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a00u ESPN 5 | LATAM 720ᴾ (02)
-http://38.250.174.39:8199/play/a00u/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a00u ESPN 5 | LATAM 720ᴾ (03)
-http://38.250.174.39:8199/play/a00u/index.mpd
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a00x AMC | LATAM 1080ᴾ (01)
-http://38.250.174.39:8199/play/a00x/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a00x AMC | LATAM 1080ᴾ (02)
-http://38.250.174.39:8199/play/a00x/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a00x AMC | LATAM 1080ᴾ (03)
-http://38.250.174.39:8199/play/a00x/index.mpd
-
-
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01a ESPN 6 | LATAM 720ᴾ (01)
-http://38.250.174.39:8199/play/a01a/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01a ESPN 6 | LATAM 720ᴾ (02)
-http://38.250.174.39:8199/play/a01a/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01a ESPN 6 | LATAM 720ᴾ (03)
-http://38.250.174.39:8199/play/a01a/index.mpd
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01d COMEDY CENTRAL | LATAM 1080ᴾ (01)
-http://38.250.174.39:8199/play/a01d/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01d COMEDY CENTRAL | LATAM 1080ᴾ (02)
-http://38.250.174.39:8199/play/a01d/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01d COMEDY CENTRAL | LATAM 1080ᴾ (03)
-http://38.250.174.39:8199/play/a01d/index.mpd
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01e GOURMET | LATAM 1080ᴾ (01)
-http://38.250.174.39:8199/play/a01e/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01e GOURMET | LATAM 1080ᴾ (02)
-http://38.250.174.39:8199/play/a01e/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01e GOURMET | LATAM 1080ᴾ (03)
-http://38.250.174.39:8199/play/a01e/index.mpd
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01f UNIVERSAL TV | LATAM 1080ᴾ (01)
-http://38.250.174.39:8199/play/a01f/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01f UNIVERSAL TV | LATAM 1080ᴾ (02)
-http://38.250.174.39:8199/play/a01f/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01f UNIVERSAL TV | LATAM 1080ᴾ (03)
-http://38.250.174.39:8199/play/a01f/index.mpd
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01i DISCOVERY WORLD | LATAM 1080ᴾ (01)
-http://38.250.174.39:8199/play/a01i/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01i DISCOVERY WORLD | LATAM 1080ᴾ (02)
-http://38.250.174.39:8199/play/a01i/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01i DISCOVERY WORLD | LATAM 1080ᴾ (03)
-http://38.250.174.39:8199/play/a01i/index.mpd
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01k TNT NOVELAS | LATAM 1080ᴾ (01)
-http://38.250.174.39:8199/play/a01k/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01k TNT NOVELAS | LATAM 1080ᴾ (02)
-http://38.250.174.39:8199/play/a01k/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01k TNT NOVELAS | LATAM 1080ᴾ (03)
-http://38.250.174.39:8199/play/a01k/index.mpd
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01l ESPN 3 | LATAM 720ᴾ (01)
-http://38.250.174.39:8199/play/a01l/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01l ESPN 3 | LATAM 720ᴾ (02)
-http://38.250.174.39:8199/play/a01l/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01l ESPN 3 | LATAM 720ᴾ (03)
-http://38.250.174.39:8199/play/a01l/index.mpd
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01m MTV | LATAM 1080ᴾ (01)
-http://38.250.174.39:8199/play/a01m/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01m MTV | LATAM 1080ᴾ (02)
-http://38.250.174.39:8199/play/a01m/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01m MTV | LATAM 1080ᴾ (03)
-http://38.250.174.39:8199/play/a01m/index.mpd
-
-
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a02r TLC | LATAM ˢᴰ480ᴾ (01)
 http://38.250.174.39:8199/play/a02r/index.m3u8
@@ -3512,62 +3314,6 @@ http://38.250.174.39:8199/play/a02y/index.m4s
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a02y EWTN | LATAM ˢᴰ480ᴾ (03)
 http://38.250.174.39:8199/play/a02y/index.mpd
 
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03a NATIONAL GEOGRAPHIC | LATAM 1080ᴾ (01)
-http://38.250.174.39:8199/play/a03a/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03a NATIONAL GEOGRAPHIC | LATAM 1080ᴾ (02)
-http://38.250.174.39:8199/play/a03a/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03a NATIONAL GEOGRAPHIC | LATAM 1080ᴾ (03)
-http://38.250.174.39:8199/play/a03a/index.mpd
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03b TNT SPORTS | CL LATAM 1080ᴾ (01)
-http://38.250.174.39:8199/play/a03b/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03b TNT SPORTS | CL LATAM 1080ᴾ (02)
-http://38.250.174.39:8199/play/a03b/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03b TNT SPORTS | CL LATAM 1080ᴾ (03)
-http://38.250.174.39:8199/play/a03b/index.mpd
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03c CINECANAL | LATAM 1080ᴾ (01)
-http://38.250.174.39:8199/play/a03c/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03c CINECANAL | LATAM 1080ᴾ (02)
-http://38.250.174.39:8199/play/a03c/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03c CINECANAL | LATAM 1080ᴾ (03)
-http://38.250.174.39:8199/play/a03c/index.mpd
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03e AXN | LATAM 1080ᴾ (01)
-http://38.250.174.39:8199/play/a03e/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03e AXN | LATAM 1080ᴾ (02)
-http://38.250.174.39:8199/play/a03e/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03e AXN | LATAM 1080ᴾ (03)
-http://38.250.174.39:8199/play/a03e/index.mpd
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03f DISCOVERY ID | LATAM 1080ᴾ (01)
-http://38.250.174.39:8199/play/a03f/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03f DISCOVERY ID | LATAM 1080ᴾ (02)
-http://38.250.174.39:8199/play/a03f/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03f DISCOVERY ID | LATAM 1080ᴾ (03)
-http://38.250.174.39:8199/play/a03f/index.mpd
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03h DISNEY CHANNEL | LATAM 1080ᴾ (01)
-http://38.250.174.39:8199/play/a03h/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03h DISNEY CHANNEL | LATAM 1080ᴾ (02)
-http://38.250.174.39:8199/play/a03h/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03h DISNEY CHANNEL | LATAM 1080ᴾ (03)
-http://38.250.174.39:8199/play/a03h/index.mpd
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03j FX | LATAM 1080ᴾ (01)
-http://38.250.174.39:8199/play/a03j/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03j FX | LATAM 1080ᴾ (02)
-http://38.250.174.39:8199/play/a03j/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03j FX | LATAM 1080ᴾ (03)
-http://38.250.174.39:8199/play/a03j/index.mpd
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03k STAR CHANNEL | LATAM 1080ᴾ (01)
-http://38.250.174.39:8199/play/a03k/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03k STAR CHANNEL | LATAM 1080ᴾ (02)
-http://38.250.174.39:8199/play/a03k/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03k STAR CHANNEL | LATAM 1080ᴾ (03)
-http://38.250.174.39:8199/play/a03k/index.mpd
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03n TV PERU | PE LATAM ˢᴰ480ᴾ (01)
 http://38.250.174.39:8199/play/a03n/index.m3u8
@@ -3638,8 +3384,6 @@ http://38.250.174.39:8199/play/a03z/index.m3u8
 http://38.250.174.39:8199/play/a03z/index.m4s
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03z GLOBAL TELEVISION | PE LATAM ˢᴰ480ᴾ (03)
 http://38.250.174.39:8199/play/a03z/index.mpd
-
-
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a04f BABY TV | LATAM ˢᴰ480ᴾ (01)
@@ -3749,6 +3493,267 @@ http://38.250.174.39:8199/play/a04x/index.mpd
 
 
 
+
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01l ESPN 3 | LATAM 720ᴾ (01)
+http://38.250.174.39:8199/play/a01l/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01l ESPN 3 | LATAM 720ᴾ (02)
+http://38.250.174.39:8199/play/a01l/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01l ESPN 3 | LATAM 720ᴾ (03)
+http://38.250.174.39:8199/play/a01l/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a00u ESPN 5 | LATAM 720ᴾ (01)
+http://38.250.174.39:8199/play/a00u/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a00u ESPN 5 | LATAM 720ᴾ (02)
+http://38.250.174.39:8199/play/a00u/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a00u ESPN 5 | LATAM 720ᴾ (03)
+http://38.250.174.39:8199/play/a00u/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01a ESPN 6 | LATAM 720ᴾ (01)
+http://38.250.174.39:8199/play/a01a/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01a ESPN 6 | LATAM 720ᴾ (02)
+http://38.250.174.39:8199/play/a01a/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01a ESPN 6 | LATAM 720ᴾ (03)
+http://38.250.174.39:8199/play/a01a/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a071 ESPN 7 | LATAM 720ᴾ (01)
+http://38.250.174.39:8199/play/a071/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a071 ESPN 7 | LATAM 720ᴾ (02)
+http://38.250.174.39:8199/play/a071/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a071 ESPN 7 | LATAM 720ᴾ (03)
+http://38.250.174.39:8199/play/a071/index.mpd
+
+
+
+
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a005 L1 LIGA1 | PE LATAM 1080ᴾ (01)
+http://38.250.174.39:8199/play/a005/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a005 L1 LIGA1 | PE LATAM 1080ᴾ (02)
+http://38.250.174.39:8199/play/a005/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a005 L1 LIGA1 | PE LATAM 1080ᴾ (03)
+http://38.250.174.39:8199/play/a005/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a010 STUDIO UNIVERSAL | LATAM 1080ᴾ (01)
+http://38.250.174.39:8199/play/a010/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a010 STUDIO UNIVERSAL | LATAM 1080ᴾ (02)
+http://38.250.174.39:8199/play/a010/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a010 STUDIO UNIVERSAL | LATAM 1080ᴾ (03)
+http://38.250.174.39:8199/play/a010/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a017 AMERICA TELEVISION | PE LATAM ˢᴰ1080ᴾ (01)
+http://38.250.174.39:8199/play/a017/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a017 AMERICA TELEVISION | PE LATAM ˢᴰ1080ᴾ (02)
+http://38.250.174.39:8199/play/a017/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a017 AMERICA TELEVISION | PE LATAM ˢᴰ1080ᴾ (03)
+http://38.250.174.39:8199/play/a017/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a019 El 13 | CL LATAM ˢᴰ1080ᴾ (01)
+http://38.250.174.39:8199/play/a019/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a019 El 13 | CL LATAM ˢᴰ1080ᴾ (02)
+http://38.250.174.39:8199/play/a019/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a019 El 13 | CL LATAM ˢᴰ1080ᴾ (03)
+http://38.250.174.39:8199/play/a019/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a033 BETHEL | PE LATAM 1080ᴾ (01)
+http://38.250.174.39:8199/play/a033/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a033 BETHEL | PE LATAM 1080ᴾ (02)
+http://38.250.174.39:8199/play/a033/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a033 BETHEL | PE LATAM 1080ᴾ (03)
+http://38.250.174.39:8199/play/a033/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a039 HISTORY | LATAM 1080ᴾ (01)
+http://38.250.174.39:8199/play/a039/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a039 HISTORY | LATAM 1080ᴾ (02)
+http://38.250.174.39:8199/play/a039/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a039 HISTORY | LATAM 1080ᴾᴾ (03)
+http://38.250.174.39:8199/play/a039/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a060 HBO | LATAM 1080ᴾ (01)
+http://38.250.174.39:8199/play/a060/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a060 HBO | LATAM 1080ᴾ (02)
+http://38.250.174.39:8199/play/a060/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a060 HBO | LATAM 1080ᴾ (03)
+http://38.250.174.39:8199/play/a060/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a062 MTV | LATAM 1080ᴾ (01)
+http://38.250.174.39:8199/play/a062/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a062 MTV | LATAM 1080ᴾ (02)
+http://38.250.174.39:8199/play/a062/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a062 MTV | LATAM 1080ᴾ (03)
+http://38.250.174.39:8199/play/a062/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a065 PASIONES | LATAM 1080ᴾ (01)
+http://38.250.174.39:8199/play/a065/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a065 PASIONES | LATAM 1080ᴾ (02)
+http://38.250.174.39:8199/play/a065/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a065 PASIONES | LATAM 1080ᴾ (03)
+http://38.250.174.39:8199/play/a065/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a066 TNT SPORTS PREMIUM | LATAM 1080ᴾ (01)
+http://38.250.174.39:8199/play/a066/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a066 TNT SPORTS PREMIUM | LATAM 1080ᴾ (02)
+http://38.250.174.39:8199/play/a066/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a066 TNT SPORTS PREMIUM | LATAM 1080ᴾ (03)
+http://38.250.174.39:8199/play/a066/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a067 HBO POP | LATAM 1080ᴾ (01)
+http://38.250.174.39:8199/play/a067/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a067 HBO POP | LATAM 1080ᴾ (02)
+http://38.250.174.39:8199/play/a067/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a067 HBO POP | LATAM 1080ᴾ (03)
+http://38.250.174.39:8199/play/a067/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a074 TNT SERIES | LATAM 1080ᴾ (01)
+http://38.250.174.39:8199/play/a074/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a074 TNT SERIES | LATAM 1080ᴾ (02)
+http://38.250.174.39:8199/play/a074/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a074 TNT SERIES | LATAM 1080ᴾ (03)
+http://38.250.174.39:8199/play/a074/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a075 A3S SERIES INT | LATAM 1080ᴾ (01)
+http://38.250.174.39:8199/play/a075/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a075 A3S SERIES INT | LATAM 1080ᴾ (02)
+http://38.250.174.39:8199/play/a075/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a075 A3S SERIES INT | LATAM 1080ᴾ (03)
+http://38.250.174.39:8199/play/a075/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a076 TNT SERIES | LATAM 1080ᴾ (01)
+http://38.250.174.39:8199/play/a076/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a076 TNT SERIES | LATAM 1080ᴾ (02)
+http://38.250.174.39:8199/play/a076/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a076 TNT SERIES | LATAM 1080ᴾ (03)
+http://38.250.174.39:8199/play/a076/index.mpd
+
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a00k TVN | LATAM 1080ᴾ (01)
+http://38.250.174.39:8199/play/a00k/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a00k TVN | LATAM 1080ᴾ (02)
+http://38.250.174.39:8199/play/a00k/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a00k TVN | LATAM 1080ᴾ (03)
+http://38.250.174.39:8199/play/a00k/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a00m PASIONES | LATAM 1080ᴾ (01)
+http://38.250.174.39:8199/play/a00m/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a00m PASIONES | LATAM 1080ᴾ (02)
+http://38.250.174.39:8199/play/a00m/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a00m PASIONES | LATAM 1080ᴾ (03)
+http://38.250.174.39:8199/play/a00m/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a00q El Trece | CL LATAM 1080ᴾ (01)
+http://38.250.174.39:8199/play/a00q/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a00q El Trece | CL LATAM 1080ᴾ (02)
+http://38.250.174.39:8199/play/a00q/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a00q El Trece | CL LATAM 1080ᴾ (03)
+http://38.250.174.39:8199/play/a00q/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a00x AMC | LATAM 1080ᴾ (01)
+http://38.250.174.39:8199/play/a00x/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a00x AMC | LATAM 1080ᴾ (02)
+http://38.250.174.39:8199/play/a00x/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a00x AMC | LATAM 1080ᴾ (03)
+http://38.250.174.39:8199/play/a00x/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01d COMEDY CENTRAL | LATAM 1080ᴾ (01)
+http://38.250.174.39:8199/play/a01d/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01d COMEDY CENTRAL | LATAM 1080ᴾ (02)
+http://38.250.174.39:8199/play/a01d/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01d COMEDY CENTRAL | LATAM 1080ᴾ (03)
+http://38.250.174.39:8199/play/a01d/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01e GOURMET | LATAM 1080ᴾ (01)
+http://38.250.174.39:8199/play/a01e/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01e GOURMET | LATAM 1080ᴾ (02)
+http://38.250.174.39:8199/play/a01e/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01e GOURMET | LATAM 1080ᴾ (03)
+http://38.250.174.39:8199/play/a01e/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01f UNIVERSAL TV | LATAM 1080ᴾ (01)
+http://38.250.174.39:8199/play/a01f/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01f UNIVERSAL TV | LATAM 1080ᴾ (02)
+http://38.250.174.39:8199/play/a01f/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01f UNIVERSAL TV | LATAM 1080ᴾ (03)
+http://38.250.174.39:8199/play/a01f/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01i DISCOVERY WORLD | LATAM 1080ᴾ (01)
+http://38.250.174.39:8199/play/a01i/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01i DISCOVERY WORLD | LATAM 1080ᴾ (02)
+http://38.250.174.39:8199/play/a01i/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01i DISCOVERY WORLD | LATAM 1080ᴾ (03)
+http://38.250.174.39:8199/play/a01i/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01k TNT NOVELAS | LATAM 1080ᴾ (01)
+http://38.250.174.39:8199/play/a01k/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01k TNT NOVELAS | LATAM 1080ᴾ (02)
+http://38.250.174.39:8199/play/a01k/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01k TNT NOVELAS | LATAM 1080ᴾ (03)
+http://38.250.174.39:8199/play/a01k/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01m MTV | LATAM 1080ᴾ (01)
+http://38.250.174.39:8199/play/a01m/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01m MTV | LATAM 1080ᴾ (02)
+http://38.250.174.39:8199/play/a01m/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a01m MTV | LATAM 1080ᴾ (03)
+http://38.250.174.39:8199/play/a01m/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03a NATIONAL GEOGRAPHIC | LATAM 1080ᴾ (01)
+http://38.250.174.39:8199/play/a03a/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03a NATIONAL GEOGRAPHIC | LATAM 1080ᴾ (02)
+http://38.250.174.39:8199/play/a03a/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03a NATIONAL GEOGRAPHIC | LATAM 1080ᴾ (03)
+http://38.250.174.39:8199/play/a03a/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03b TNT SPORTS | CL LATAM 1080ᴾ (01)
+http://38.250.174.39:8199/play/a03b/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03b TNT SPORTS | CL LATAM 1080ᴾ (02)
+http://38.250.174.39:8199/play/a03b/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03b TNT SPORTS | CL LATAM 1080ᴾ (03)
+http://38.250.174.39:8199/play/a03b/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03c CINECANAL | LATAM 1080ᴾ (01)
+http://38.250.174.39:8199/play/a03c/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03c CINECANAL | LATAM 1080ᴾ (02)
+http://38.250.174.39:8199/play/a03c/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03c CINECANAL | LATAM 1080ᴾ (03)
+http://38.250.174.39:8199/play/a03c/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03e AXN | LATAM 1080ᴾ (01)
+http://38.250.174.39:8199/play/a03e/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03e AXN | LATAM 1080ᴾ (02)
+http://38.250.174.39:8199/play/a03e/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03e AXN | LATAM 1080ᴾ (03)
+http://38.250.174.39:8199/play/a03e/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03f DISCOVERY ID | LATAM 1080ᴾ (01)
+http://38.250.174.39:8199/play/a03f/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03f DISCOVERY ID | LATAM 1080ᴾ (02)
+http://38.250.174.39:8199/play/a03f/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03f DISCOVERY ID | LATAM 1080ᴾ (03)
+http://38.250.174.39:8199/play/a03f/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03h DISNEY CHANNEL | LATAM 1080ᴾ (01)
+http://38.250.174.39:8199/play/a03h/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03h DISNEY CHANNEL | LATAM 1080ᴾ (02)
+http://38.250.174.39:8199/play/a03h/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03h DISNEY CHANNEL | LATAM 1080ᴾ (03)
+http://38.250.174.39:8199/play/a03h/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03j FX | LATAM 1080ᴾ (01)
+http://38.250.174.39:8199/play/a03j/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03j FX | LATAM 1080ᴾ (02)
+http://38.250.174.39:8199/play/a03j/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03j FX | LATAM 1080ᴾ (03)
+http://38.250.174.39:8199/play/a03j/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03k STAR CHANNEL | LATAM 1080ᴾ (01)
+http://38.250.174.39:8199/play/a03k/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03k STAR CHANNEL | LATAM 1080ᴾ (02)
+http://38.250.174.39:8199/play/a03k/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ˢᵈᴛvᴾᴿᵒ①ᴱˢᴾᴬᴺᵒᴸ🇪🇸",🇪🇸a03k STAR CHANNEL | LATAM 1080ᴾ (03)
+http://38.250.174.39:8199/play/a03k/index.mpd
 
 
 
