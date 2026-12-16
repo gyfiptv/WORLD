@@ -4197,17 +4197,6 @@ http://212.5.144.156/tnt/playlist.m3u8
 
 
 
-
-
-
-
-
-
-
-
-
-
-
 #EXTM3U
 #EXTINF:-1 tvg-name="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/512px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸", ##########  ♥ GROUP 01 📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸 ♥  ##########
 https://mediaserver.abnvideos.com/streams/abnbiblemovies.m3u8
@@ -5187,24 +5176,6 @@ http://185.121.1.163:8083/FootballHD/index.m3u8
 
 
 
-
-
-#EXTM3U
-#EXTINF:-1 tvg-name="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/512px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸", ##########  ♥ GROUP 01 📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸 ♥  ##########
-https://mediaserver.abnvideos.com/streams/abnbiblemovies.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",✝️ᴱᴺᴸᴬᶜᴱᴛv🇪🇸 ᴛvᴾᴸᵁˢ 🇺🇸  🌐🌎⭐ 01ᵀᵛ📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸 ⭐🌎🌐
-https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",✝️ᴱˣᵀᴿᴱᴹᴬᴛv🇪🇸  185.227.34 📺✝🙏🏻Reload PLAYLIST Daily🙏🏻✝🎦
-http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/47lKxmt.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸Ⓜ² AXN WHITE (USA) | Poland 576ᴾ
-http://185.227.34.179:8080/axn-white/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Peo1QiZ.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸Ⓜ² AXN BLACK (USA) | Poland 576ᴾ
-http://185.227.34.179:8080/axn-black/index.m3u8
-
-
-
-
 #EXTM3U
 #EXTINF:-1 tvg-name="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/512px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸", ##########  ♥ GROUP 01 📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸 ♥  ##########
 https://mediaserver.abnvideos.com/streams/abnbiblemovies.m3u8
@@ -5215,10 +5186,6 @@ http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/j204ndp.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸① TELEMUNDO INTERNACIONAL | ˢᴰ480ᴾ
 http://190.60.46.156:8089/TELEMUNDO/index.m3u8
-
-
-
-
 
 
 
@@ -5242,6 +5209,41 @@ http://190.93.224.42/LIGA-1-MAX/index.m3u8
 http://190.93.224.42/LATINA/index.m3u8
 
 
+
+
+#EXTM3U
+#EXTINF:-1 tvg-name="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/512px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸", ##########  ♥ GROUP 01 📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸 ♥  ##########
+https://mediaserver.abnvideos.com/streams/abnbiblemovies.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",✝️ᴱᴺᴸᴬᶜᴱᴛv🇪🇸 ᴛvᴾᴸᵁˢ 🇺🇸  🌐🌎⭐ 01ᵀᵛ📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸 ⭐🌎🌐
+https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",✝️ᴱˣᵀᴿᴱᴹᴬᴛv🇪🇸  Worldᵀᵛ 📺✝🙏🏻Reload PLAYLIST Daily🙏🏻✝🎦
+http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/47lKxmt.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸Ⓜ² AXN WHITE (USA) | Poland 576ᴾ
+http://185.227.34.179:8080/axn-white/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Peo1QiZ.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸Ⓜ² AXN BLACK (USA) | Poland 576ᴾ
+http://185.227.34.179:8080/axn-black/index.m3u8
+
+
+#EXTM3U
+#EXTINF:-1 tvg-name="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/512px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸", ##########  ♥ GROUP 01 📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸 ♥  ##########
+https://mediaserver.abnvideos.com/streams/abnbiblemovies.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",✝️ᴱᴺᴸᴬᶜᴱᴛv🇪🇸 ᴛvᴾᴸᵁˢ 🇺🇸  🌐🌎⭐ 01ᵀᵛ📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸 ⭐🌎🌐
+https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",✝️ᴱˣᵀᴿᴱᴹᴬᴛv🇪🇸  Worldᵀᵛ 📺✝🙏🏻Reload PLAYLIST Daily🙏🏻✝🎦
+http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇺🇸Ⓜ² CINEMAX (Czech Republic) | 1080ᴾ
+http://88.212.15.50/live/test_cinemax_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇺🇸Ⓜ² DISCOVERY CHANNEL (Czech Republic) | 1080ᴾ
+http://88.212.15.50/live/test_discovery_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇺🇸Ⓜ² INVESTIGATION DISCOVERY ID (Czech Republic) | 1080ᴾ
+http://88.212.15.50/live/test_id_hevc_atktv/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/foLICwL.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇺🇸Ⓜ² DISCOVERY ASIA TAIWAN | 1080ᴾ
+http://125.227.210.55:1004/VideoInput/play.ts
 
 
 
@@ -5289,15 +5291,12 @@ http://38.134.250.110:8000/play/a007/index.m3u8
 http://38.134.250.110:8000/play/a008/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a009 TNT | 720ᴾ
 http://38.134.250.110:8000/play/a009/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a010 CARACOL CO | 1080ᴾ
 http://38.134.250.110:8000/play/a010/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a011 SENAL COLOMBIA | 480ᴾ
 http://38.134.250.110:8000/play/a011/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a012 TELEANTIOQUIA TA CO | 480ᴾ
 http://38.134.250.110:8000/play/a012/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a013 TELECARIBE CO | 480ᴾ
 http://38.134.250.110:8000/play/a013/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a014 CANAL 1 CO | 480ᴾ
@@ -5312,7 +5311,6 @@ http://38.134.250.110:8000/play/a017/index.m3u8
 http://38.134.250.110:8000/play/a018/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a019 ENLACE | 1080ᴾ
 http://38.134.250.110:8000/play/a019/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a022 UNIVISION | 1080ᴾ
 http://38.134.250.110:8000/play/a022/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a023 SONY MOVIES | 1080ᴾ
@@ -5331,9 +5329,9 @@ http://38.134.250.110:8000/play/a028/index.m3u8
 http://38.134.250.110:8000/play/a029/index.m3u8
 
 
+
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a00a CINECANAL | 1080ᴾ
 http://38.134.250.110:8000/play/a00a/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a00c DHE | 1080ᴾ
 http://38.134.250.110:8000/play/a00c/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a00d HISTORY | 1080ᴾ
@@ -5346,10 +5344,8 @@ http://38.134.250.110:8000/play/a00f/index.m3u8
 http://38.134.250.110:8000/play/a00g/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a00h DISCOVERY ID | 1080ᴾ
 http://38.134.250.110:8000/play/a00h/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a00i RCN | 1080ᴾ
 http://38.134.250.110:8000/play/a00i/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a00j DISCOVERY ANIMAL PLANET | 1080ᴾ
 http://38.134.250.110:8000/play/a00j/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a00k DISCOVERY CHANNEL | 1080ᴾ
@@ -5382,15 +5378,12 @@ http://38.134.250.110:8000/play/a00w/index.m3u8
 http://38.134.250.110:8000/play/a00x/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/E%21_Logo_2012.svg/500px-E%21_Logo_2012.svg.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a00x ENTERTAINMENT! | 1080ᴾ
 http://38.134.250.110:8000/play/a00x/playlist.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a00y MTV | 1080ᴾ
 http://38.134.250.110:8000/play/a00y/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a00z CITY TV CO | 1080ᴾ
 http://38.134.250.110:8000/play/a00z/index.m3u8
 
 
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01y DISCOVERY TURBO | 1080ᴾ
-http://38.134.250.110:8000/play/a01y/index.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01a ESPN 5 D+ | 720ᴾ
 http://38.134.250.110:8000/play/a01a/index.m3u8
@@ -5406,19 +5399,16 @@ http://38.134.250.110:8000/play/a01e/index.m3u8
 http://38.134.250.110:8000/play/a01f/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01g CINE MEXICANO | 1080ᴾ
 http://38.134.250.110:8000/play/a01g/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01l OYE MUSIC | 1080ᴾ
 http://38.134.250.110:8000/play/a01l/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01m TELEMETRO | 1080ᴾ
 http://38.134.250.110:8000/play/a01m/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01o RPC PA | 1080ᴾ
 http://38.134.250.110:8000/play/a01o/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01p RUMBA TV | 1080ᴾ
 http://38.134.250.110:8000/play/a01p/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01q TLN TELE NOSTALGIA | 1080ᴾ
 http://38.134.250.110:8000/play/a01q/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01s DISTRITO COMEDIA | 1080ᴾ
 http://38.134.250.110:8000/play/a01s/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01t TOONCAST | 1080ᴾ
@@ -5429,7 +5419,6 @@ http://38.134.250.110:8000/play/a01u/index.m3u8
 http://38.134.250.110:8000/play/a01v/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01w BABY TV | 720ᴾ
 http://38.134.250.110:8000/play/a01w/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01y DISCOVERY TURBO | 1080ᴾ
 http://38.134.250.110:8000/play/a01y/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01z [ADULT SWIM] | 1080ᴾ
@@ -5438,22 +5427,18 @@ http://38.134.250.110:8000/play/a01z/index.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a02a GOLDEN EDGE | 1080ᴾ
 http://38.134.250.110:8000/play/a02a/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a02c PANICO | 1080ᴾ
 http://38.134.250.110:8000/play/a02c/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a02d CINE FAMILIAR | 720ᴾ
 http://38.134.250.110:8000/play/a02d/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a02f CINE HISPANO | 720ᴾ
 http://38.134.250.110:8000/play/a02f/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a02g CANAL INFANTIL | 720ᴾ
 http://38.134.250.110:8000/play/a02g/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a02h CINE PREMIUM | 720ᴾ
 http://38.134.250.110:8000/play/a02h/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a02i TELEVEN | 1080ᴾ
 http://38.134.250.110:8000/play/a02i/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a02j MIMUSICA REGGAETON | 720ᴾ
 http://38.134.250.110:8000/play/a02j/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a02k MIMUSICA HITS | 720ᴾ
@@ -5470,10 +5455,8 @@ http://38.134.250.110:8000/play/a02o/index.m3u8
 http://38.134.250.110:8000/play/a02p/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a02q TELEFILMS | 720ᴾ
 http://38.134.250.110:8000/play/a02q/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a02s RPC PA | 1080ᴾ
 http://38.134.250.110:8000/play/a02s/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a02w HISPANIA STREAM | 480ᴾ
 http://38.134.250.110:8000/play/a02w/index.m3u8
 
@@ -5490,64 +5473,61 @@ https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
 http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u
 
 
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a042 CANAL CONGRESO | COL LAT ˢᴰ480ᴾ
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a042 CANAL CONGRESO | COL ˢᴰ480ᴾ
 http://38.211.118.56:50002/play/a042/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a045 CANAL INSTITUCIONAL | COL LAT ˢᴰ480ᴾ
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a045 CANAL INSTITUCIONAL | COL ˢᴰ480ᴾ
 http://38.211.118.56:50002/play/a045/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a047 CANAL CAPITAL | COL LAT ˢᴰ480ᴾ
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a047 CANAL CAPITAL | COL ˢᴰ480ᴾ
 http://38.211.118.56:50002/play/a047/index.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a048 CITY TV | COL LAT ˢᴰ480ᴾ
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a048 CITY TV | COL ˢᴰ480ᴾ
 http://38.211.118.56:50002/play/a048/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a051 AMC | COL LAT 1080ᴾ
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a051 AMC | 1080ᴾ
 http://38.211.118.56:50002/play/a051/index.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a072 UNIVERSAL TV | COL LAT 1080ᴾ
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a072 UNIVERSAL TV | 1080ᴾ
 http://38.211.118.56:50002/play/a072/index.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fa ESPN 2 | COL LATAM 720ᴾ
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fa ESPN 2 | COL720ᴾ
 http://38.211.118.56:50002/play/a0fa/index.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fb FOOD NETWORK | CO 1080ᴾ
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fb FOOD NETWORK | 1080ᴾ
 http://38.211.118.56:50002/play/a0fb/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fc FX | CO 1080ᴾ
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fc FX | 1080ᴾ
 http://38.211.118.56:50002/play/a0fc/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fd GOLDEN EDGE | CO 1080ᴾ
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fd GOLDEN EDGE | 1080ᴾ
 http://38.211.118.56:50002/play/a0fd/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fe GOLDEN | CO 1080ᴾ
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fe GOLDEN | 1080ᴾ
 http://38.211.118.56:50002/play/a0fe/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fg DISCOVERY H&H | CO 1080ᴾ
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fg DISCOVERY H&H | 1080ᴾ
 http://38.211.118.56:50002/play/a0fg/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fh H TV | CO 1080ᴾ
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fh H TV | 1080ᴾ
 http://38.211.118.56:50002/play/a0fh/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fi DISCOVERY ID | CO 1080ᴾ
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fi DISCOVERY ID | 1080ᴾ
 http://38.211.118.56:50002/play/a0fi/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fj NATIONAL GEOGRAPHIC | CO 1080ᴾ
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fj NATIONAL GEOGRAPHIC | 1080ᴾ
 http://38.211.118.56:50002/play/a0fj/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fk SPACE | CO 1080ᴾ
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fk SPACE | 1080ᴾ
 http://38.211.118.56:50002/play/a0fk/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fl TCM | CO 1080ᴾ
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fl TCM | 1080ᴾ
 http://38.211.118.56:50002/play/a0fl/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fm TLC | CO 1080ᴾ
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fm TLC | 1080ᴾ
 http://38.211.118.56:50002/play/a0fm/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fn TNT NOVELAS | CO 1080ᴾ
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fn TNT NOVELAS | 1080ᴾ
 http://38.211.118.56:50002/play/a0fn/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fo TNT SERIES | CO 1080ᴾ
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fo TNT SERIES | 1080ᴾ
 http://38.211.118.56:50002/play/a0fo/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fp TNT | CO 1080ᴾ
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fp TNT | 1080ᴾ
 http://38.211.118.56:50002/play/a0fp/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fq TOONCAST | CO 1080ᴾ
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fq TOONCAST | 1080ᴾ
 http://38.211.118.56:50002/play/a0fq/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0ft STUDIO UNIVERSAL | CO ˢᴰ480ᴾ
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0ft STUDIO UNIVERSAL | ˢᴰ480ᴾ
 http://38.211.118.56:50002/play/a0ft/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fv BITME | CO 1080ᴾ
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fv BITME | 1080ᴾ
 http://38.211.118.56:50002/play/a0fv/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fw EWTN | CO 720ᴾ
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fw EWTN | 720ᴾ
 http://38.211.118.56:50002/play/a0fw/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fx TELEHIT | CO 720ᴾ
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fx TELEHIT | 720ᴾ
 http://38.211.118.56:50002/play/a0fx/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fz TELEMUNDO INTERNACIONAL | CO ˢᴰ480ᴾ
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0fz TELEMUNDO INTERNACIONAL | ˢᴰ480ᴾ
 http://38.211.118.56:50002/play/a0fz/index.m3u8
 
 
@@ -5559,12 +5539,16 @@ http://38.211.118.56:50002/play/a0fz/index.m3u8
 https://mediaserver.abnvideos.com/streams/abnbiblemovies.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",✝️ᴱᴺᴸᴬᶜᴱᴛv🇪🇸 ᴛvᴾᴸᵁˢ 🇺🇸  🌐🌎⭐ 01ᵀᵛ📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸 ⭐🌎🌐
 https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",✝️ᴱˣᵀᴿᴱᴹᴬᴛv🇪🇸  38.224.231.claro 📺✝🙏🏻Reload PLAYLIST Daily🙏🏻✝🎦
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",✝️ᴱˣᵀᴿᴱᴹᴬᴛv🇪🇸  38.224.231.clarotv 📺✝🙏🏻Reload PLAYLIST Daily🙏🏻✝🎦
 http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u
 
 
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a010 SPACE | ˢᴰ480ᴾ
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a010 SPACE | ˢᴰ480ᴾ (01)
 http://38.224.231.176:8000/play/a010/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a010 SPACE | ˢᴰ480ᴾ (02)
+http://38.224.231.176:8000/play/a010/index.m4s
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a010 SPACE | ˢᴰ480ᴾ (03)
+http://38.224.231.176:8000/play/a010/index.mpd
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a011 STAR CHANNEL | ˢᴰ480ᴾ
 http://38.224.231.176:8000/play/a011/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a012 TNT | ˢᴰ480ᴾ
@@ -5583,16 +5567,18 @@ http://38.224.231.176:8000/play/a017/index.m3u8
 http://38.224.231.176:8000/play/a018/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a019 GLOBAL TV ATV PE | ˢᴰ480ᴾ
 http://38.224.231.176:8000/play/a019/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a020 ENLACE TV | ˢᴰ480ᴾ
 http://38.224.231.176:8000/play/a020/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a021 [ADULT SWIM] | ˢᴰ480ᴾ
 http://38.224.231.176:8000/play/a021/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a023 TNT SPORTS | ˢᴰ480ᴾ
 http://38.224.231.176:8000/play/a023/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a024 ESPN 6 D+ | 720ᴾ
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a024 ESPN 6 D+ | 720ᴾ (01)
 http://38.224.231.176:8000/play/a024/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a024 ESPN 6 D+ | 720ᴾ (02)
+http://38.224.231.176:8000/play/a024/index.m4s
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a024 ESPN 6 D+ | 720ᴾ (03)
+http://38.224.231.176:8000/play/a024/index.mpd
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a025 A&E | 1080ᴾ
 http://38.224.231.176:8000/play/a025/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a026 COMEDY CENTRAL | 1080ᴾ
@@ -5603,19 +5589,26 @@ http://38.224.231.176:8000/play/a027/index.m3u8
 http://38.224.231.176:8000/play/a028/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a029 TV MUSIC | 720ᴾ
 http://38.224.231.176:8000/play/a029/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a030 CNN | ˢᴰ480ᴾ x
 http://38.224.231.176:8000/play/a030/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a031 LA RED CL | ˢᴰ480ᴾ x
 http://38.224.231.176:8000/play/a031/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a032 ESPN D+ | 720ᴾ
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a032 ESPN D+ | 720ᴾ (01)
 http://38.224.231.176:8000/play/a032/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a032 ESPN D+ | 720ᴾ (02)
+http://38.224.231.176:8000/play/a032/index.m4s
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a032 ESPN D+ | 720ᴾ (03)
+http://38.224.231.176:8000/play/a032/index.mpd
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a033 LAS ESTRELLAS | 1080ᴾ
 http://38.224.231.176:8000/play/a033/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a034 DHE | 1080ᴾ
 http://38.224.231.176:8000/play/a034/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a035 ESPN PREMIUM D+ | 720ᴾ
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a035 ESPN PREMIUM D+ | 720ᴾ (01)
 http://38.224.231.176:8000/play/a035/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a035 ESPN PREMIUM D+ | 720ᴾ (02)
+http://38.224.231.176:8000/play/a035/index.m4s
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a035 ESPN PREMIUM D+ | 720ᴾ (03)
+http://38.224.231.176:8000/play/a035/index.mpd
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a036 HBO FAMILY | 1080ᴾ
 http://38.224.231.176:8000/play/a036/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a037 HBO XTREME | 1080ᴾ
@@ -5624,18 +5617,14 @@ http://38.224.231.176:8000/play/a037/index.m3u8
 http://38.224.231.176:8000/play/a038/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a039 MEGA CL | 1080ᴾ
 http://38.224.231.176:8000/play/a039/index.m3u8
-
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a064 KANAL D DRAMA | ˢᴰ480ᴾ
 http://38.224.231.176:8000/play/a064/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a070 HISTORY 2 | ˢᴰ480ᴾ
 http://38.224.231.176:8000/play/a070/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a071 RCN | ˢᴰ480ᴾ
 http://38.224.231.176:8000/play/a071/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a072 DAYSTAR ESPANOL | ˢᴰ480ᴾ
 http://38.224.231.176:8000/play/a072/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a074 FILM & ARTS | ˢᴰ480ᴾ
 http://38.224.231.176:8000/play/a074/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a075 AMC SERIES | ˢᴰ480ᴾ
@@ -5644,19 +5633,20 @@ http://38.224.231.176:8000/play/a075/index.m3u8
 http://38.224.231.176:8000/play/a076/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a077 NTN 24 | ˢᴰ480ᴾ
 http://38.224.231.176:8000/play/a077/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a078 ESPN 2 D+ | ˢᴰ480ᴾ
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a078 ESPN 2 D+ | ˢᴰ480ᴾ (01)
 http://38.224.231.176:8000/play/a078/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a078 ESPN 2 D+ | ˢᴰ480ᴾ (02)
+http://38.224.231.176:8000/play/a078/index.m4s
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a078 ESPN 2 D+ | ˢᴰ480ᴾ (03)
+http://38.224.231.176:8000/play/a078/index.mpd
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a079 GOLF CHANNEL | ˢᴰ480ᴾ
 http://38.224.231.176:8000/play/a079/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a081 TV PERU NOTICIAS PE | ˢᴰ480ᴾ
 http://38.224.231.176:8000/play/a081/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a082 WILLAX TV | ˢᴰ480ᴾ
 http://38.224.231.176:8000/play/a082/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a085 GLOBAL TV ATV PE | ˢᴰ480ᴾ
 http://38.224.231.176:8000/play/a085/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a090 GOLF CHANNEL | ˢᴰ480ᴾ
 http://38.224.231.176:8000/play/a090/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a091 CNN EN | ˢᴰ480ᴾ
@@ -5678,8 +5668,50 @@ http://38.224.231.176:8000/play/a098/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a099 TELEVIDA | ˢᴰ480ᴾ
 http://38.224.231.176:8000/play/a099/index.m3u8
 
+
+
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01b El Trece Internacional AR | ˢᴰ480ᴾ
+http://38.224.231.176:8000/play/a01b/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01c ANTENA 3 Internacional Atresmedia ES | ˢᴰ480ᴾ
+http://38.224.231.176:8000/play/a01c/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01e HBO SIGNATURE | ˢᴰ480ᴾ
+http://38.224.231.176:8000/play/a01e/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01f HBO MUNDI | ˢᴰ480ᴾ
+http://38.224.231.176:8000/play/a01f/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01h ESPN 5 | ˢᴰ480ᴾ
+http://38.224.231.176:8000/play/a01h/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01i CARTOON NETWORK | ˢᴰ480ᴾ
+http://38.224.231.176:8000/play/a01i/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01j Discovery Kids | 1080ᴾ
 http://38.224.231.176:8000/play/a01j/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01k DISCOVERY H&H | ˢᴰ480ᴾ
+http://38.224.231.176:8000/play/a01k/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01l CNN en ESPANOL | ˢᴰ480ᴾ
+http://38.224.231.176:8000/play/a01l/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01m CINEMAX | ˢᴰ480ᴾ
+http://38.224.231.176:8000/play/a01m/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01n SONY MOVIES | ˢᴰ480ᴾ
+http://38.224.231.176:8000/play/a01n/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01o DISNEY JR | ˢᴰ480ᴾ
+http://38.224.231.176:8000/play/a01o/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01p DISCOVERY TURBO | ˢᴰ480ᴾ
+http://38.224.231.176:8000/play/a01p/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01r TLC | ˢᴰ480ᴾ
+http://38.224.231.176:8000/play/a01r/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01s DISCOVERY SCIENCE | ˢᴰ480ᴾ
+http://38.224.231.176:8000/play/a01s/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01t ENTERTAINMENT! E! | ˢᴰ480ᴾ
+http://38.224.231.176:8000/play/a01t/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01u TELEMUNDO INTERNACIONAL | ˢᴰ480ᴾ
+http://38.224.231.176:8000/play/a01u/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01v TOONCAST | ˢᴰ480ᴾ
+http://38.224.231.176:8000/play/a01v/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01w HGTV | ˢᴰ480ᴾ
+http://38.224.231.176:8000/play/a01w/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01y EWTN | ˢᴰ480ᴾ
+http://38.224.231.176:8000/play/a01y/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01z LIFETIME | ˢᴰ480ᴾ
+http://38.224.231.176:8000/play/a01z/index.m3u8
 
 
 
@@ -5934,7 +5966,12 @@ http://38.250.174.39:8199/play/a079/index.mpd
 
 
 
-
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a00h L1MAX | ˢᴰ480ᴾ (01)
+http://38.250.174.39:8199/play/a00h/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a00h L1MAX | ˢᴰ480ᴾ (02)
+http://38.250.174.39:8199/play/a00h/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a00h L1MAX | ˢᴰ480ᴾ (03)
+http://38.250.174.39:8199/play/a00h/index.mpd
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a00i TLN TLNOVELAS | ˢᴰ480ᴾ (01)
 http://38.250.174.39:8199/play/a00i/index.m3u8
@@ -6042,8 +6079,6 @@ http://38.250.174.39:8199/play/a01m/index.m3u8
 http://38.250.174.39:8199/play/a01m/index.m4s
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01m MTV | 1080ᴾ (03)
 http://38.250.174.39:8199/play/a01m/index.mpd
-
-
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a02r TLC | ˢᴰ480ᴾ (01)
 http://38.250.174.39:8199/play/a02r/index.m3u8
@@ -6316,12 +6351,6 @@ https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",✝️ᴱˣᵀᴿᴱᴹᴬᴛv🇪🇸  45.5.:8200 📺✝🙏🏻Reload PLAYLIST Daily🙏🏻✝🎦
 http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0e9 CARACOL INTERNACIONAL | ˢᴰ480ᴾ (01)
-http://45.5.117.57:8200/play/a0e9/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0e9 CARACOL INTERNACIONAL | ˢᴰ480ᴾ (02)
-http://45.5.117.57:8200/play/a0e9/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0e9 CARACOL INTERNACIONAL | ˢᴰ480ᴾ (03)
-http://45.5.117.57:8200/play/a0e9/index.mpd
 
 #EXTINF:-1 tvg-logo="https://imgx.fubo.tv/station_logos/telemundo_c.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a058 TELEMUNDO WEST | 1080ᴾ (01)
 http://45.5.117.57:8200/play/a058/index.m3u8
@@ -6329,6 +6358,14 @@ http://45.5.117.57:8200/play/a058/index.m3u8
 http://45.5.117.57:8200/play/a058/index.m4s
 #EXTINF:-1 tvg-logo="https://imgx.fubo.tv/station_logos/telemundo_c.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a058 TELEMUNDO WEST | 1080ᴾ (03)
 http://45.5.117.57:8200/play/a058/index.mpd
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0e9 CARACOL INTERNACIONAL | ˢᴰ480ᴾ (01)
+http://45.5.117.57:8200/play/a0e9/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0e9 CARACOL INTERNACIONAL | ˢᴰ480ᴾ (02)
+http://45.5.117.57:8200/play/a0e9/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0e9 CARACOL INTERNACIONAL | ˢᴰ480ᴾ (03)
+http://45.5.117.57:8200/play/a0e9/index.mpd
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/YwUVTmS.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01c ENLACE TV | ˢᴰ480ᴾ (01)
@@ -6347,12 +6384,6 @@ https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",✝️ᴱˣᵀᴿᴱᴹᴬᴛv🇪🇸  45.5.:8900 📺✝🙏🏻Reload PLAYLIST Daily🙏🏻✝🎦
 http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0e9 CARACOL INTERNACIONAL | ˢᴰ480ᴾ (01)
-http://45.5.117.57:8900/play/a0e9/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0e9 CARACOL INTERNACIONAL | ˢᴰ480ᴾ (02)
-http://45.5.117.57:8900/play/a0e9/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0e9 CARACOL INTERNACIONAL | ˢᴰ480ᴾ (03)
-http://45.5.117.57:8900/play/a0e9/index.mpd
 
 #EXTINF:-1 tvg-logo="https://imgx.fubo.tv/station_logos/telemundo_c.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a058 TELEMUNDO WEST | 1080ᴾ (01)
 http://45.5.117.57:8900/play/a058/index.m3u8
@@ -6360,6 +6391,14 @@ http://45.5.117.57:8900/play/a058/index.m3u8
 http://45.5.117.57:8900/play/a058/index.m4s
 #EXTINF:-1 tvg-logo="https://imgx.fubo.tv/station_logos/telemundo_c.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a058 TELEMUNDO WEST | 1080ᴾ (03)
 http://45.5.117.57:8900/play/a058/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0e9 CARACOL INTERNACIONAL | ˢᴰ480ᴾ (01)
+http://45.5.117.57:8900/play/a0e9/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0e9 CARACOL INTERNACIONAL | ˢᴰ480ᴾ (02)
+http://45.5.117.57:8900/play/a0e9/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0e9 CARACOL INTERNACIONAL | ˢᴰ480ᴾ (03)
+http://45.5.117.57:8900/play/a0e9/index.mpd
+
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/YwUVTmS.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01c ENLACE TV | ˢᴰ480ᴾ (01)
 http://45.5.117.57:8900/play/a01c/index.m3u8
@@ -6376,12 +6415,6 @@ https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",✝️ᴱˣᵀᴿᴱᴹᴬᴛv🇪🇸  45.5.:8900 📺✝🙏🏻Reload PLAYLIST Daily🙏🏻✝🎦
 http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0e9 CARACOL INTERNACIONAL | ˢᴰ480ᴾ (01)
-http://45.5.117.57:8999/play/a0e9/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0e9 CARACOL INTERNACIONAL | ˢᴰ480ᴾ (02)
-http://45.5.117.57:8999/play/a0e9/index.m4s
-#EXTINF:-1 tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0e9 CARACOL INTERNACIONAL | ˢᴰ480ᴾ (03)
-http://45.5.117.57:8999/play/a0e9/index.mpd
 
 #EXTINF:-1 tvg-logo="https://imgx.fubo.tv/station_logos/telemundo_c.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a058 TELEMUNDO WEST | 1080ᴾ (01)
 http://45.5.117.57:8999/play/a058/index.m3u8
@@ -6389,6 +6422,15 @@ http://45.5.117.57:8999/play/a058/index.m3u8
 http://45.5.117.57:8999/play/a058/index.m4s
 #EXTINF:-1 tvg-logo="https://imgx.fubo.tv/station_logos/telemundo_c.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a058 TELEMUNDO WEST | 1080ᴾ (03)
 http://45.5.117.57:8999/play/a058/index.mpd
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0e9 CARACOL INTERNACIONAL | ˢᴰ480ᴾ (01)
+http://45.5.117.57:8999/play/a0e9/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0e9 CARACOL INTERNACIONAL | ˢᴰ480ᴾ (02)
+http://45.5.117.57:8999/play/a0e9/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0e9 CARACOL INTERNACIONAL | ˢᴰ480ᴾ (03)
+http://45.5.117.57:8999/play/a0e9/index.mpd
+
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/YwUVTmS.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01c ENLACE TV | ˢᴰ480ᴾ (01)
 http://45.5.117.57:8999/play/a01c/index.m3u8
@@ -6444,7 +6486,6 @@ http://45.171.64.30:6060/play/a003/index.m3u8
 http://45.171.64.30:6060/play/a004/index.m3u8
 #EXTINF:-1 tvg-logo="https://amc-series.s3.amazonaws.com/menu/hbfen1Gom0_k1cyqi7rw4-amc-series-train-w.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a005 AMC SERIES | ˢᴰ480ᴾ 
 http://45.171.64.30:6060/play/a005/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a006 HGTV | ˢᴰ480ᴾ
 http://45.171.64.30:6060/play/a006/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a007 DISCOVERY SCIENCE | ˢᴰ480ᴾ
@@ -6510,6 +6551,8 @@ http://45.171.64.30:6060/play/a060/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a066 ✝RADIO RENACER | 1080ᴾ
 http://45.171.64.30:6060/play/a066/index.m3u8
 
+
+
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a00c FILM & ARTS | ˢᴰ480ᴾ
 http://45.171.64.30:6060/play/a00c/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a00d DHE | ˢᴰ480ᴾ
@@ -6518,16 +6561,17 @@ http://45.171.64.30:6060/play/a00d/index.m3u8
 http://45.171.64.30:6060/play/a00e/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a00h HBO | ˢᴰ480ᴾ
 http://45.171.64.30:6060/play/a00h/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a00i HBO 2 | 1080ᴾ
 http://45.171.64.30:6060/play/a00i/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a00j HBO+ PLUS | ˢᴰ480ᴾ
 http://45.171.64.30:6060/play/a00j/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a00k HBO FAMILY | ˢᴰ480ᴾ
 http://45.171.64.30:6060/play/a00k/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a00l HBO XTREME | ˢᴰ480ᴾ
 http://45.171.64.30:6060/play/a00l/index.m3u8
+
+
+
 
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a03a STAR CHANNEL | 1080ᴾ
 http://45.171.64.30:6060/play/a03a/index.m3u8
@@ -6539,10 +6583,8 @@ http://45.171.64.30:6060/play/a03c/index.m3u8
 http://45.171.64.30:6060/play/a03d/index.m3u8
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a03g FOX Central TigoSports | 1080ᴾ
 http://45.171.64.30:6060/play/a03g/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a03i TNT | 1080ᴾ
 http://45.171.64.30:6060/play/a03i/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a03j DISCOVERY THEATER | 1080ᴾ
 http://45.171.64.30:6060/play/a03j/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a03k DISCOVERY H&H | 1080ᴾ
@@ -6632,26 +6674,20 @@ http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a063 ECDF | 720ᴾ
 http://45.224.96.220:18000/play/a063/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a073 RT TV | 540ᴾ
 http://45.224.96.220:18000/play/a073/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a079 WISE TV | 720ᴾ
 http://45.224.96.220:18000/play/a079/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a082 SPACE | 1080ᴾ
 http://45.224.96.220:18000/play/a082/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a083 CINECANAL | 1080ᴾ
 http://45.224.96.220:18000/play/a083/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a084 CINEMAX | 720ᴾ
 http://45.224.96.220:18000/play/a084/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a086 CARTOON NETWORK | 720ᴾ
 http://45.224.96.220:18000/play/a086/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a095 CANELA TV | ˢᴰ480ᴾ
 http://45.224.96.220:18000/play/a095/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/MJzuRAN.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a098 RCN MAS | 540ᴾ
 http://45.224.96.220:18000/play/a098/index.m3u8
 
@@ -6748,63 +6784,20 @@ https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
 http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
 
 
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/oT5CAvd.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a061 TUDN MX | 1080ᴾ
-http://168.228.44.241:9997/play/a061/index.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://imgx.fubo.tv/station_logos/espn-hd-deportes-c.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0dz ESPN DEPORTES HD | 720ᴾ 
-http://168.228.44.241:9997/play/a0dz/index.m3u8
-#EXTINF:-1 tvg-logo="https://imgx.fubo.tv/station_logos/espn-hd-deportes-c.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0dz ESPN DEPORTES HD | 720ᴾ x
-http://168.228.44.241:9998/play/a0dz/index.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://imgx.fubo.tv/station_logos/espn-hd-deportes-c.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a06p ESPN MX | 1080ᴾ
-http://168.228.44.241:9997/play/a06p/index.m3u8
-
-
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Sr3EoK5.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a09d UNIVISION 23 WLTV-DT N+ | 720ᴾ
-http://168.228.44.241:9997/play/a09d/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a09e UNIMAS Mountain N+ | 1080ᴾ
-http://168.228.44.241:9997/play/a09e/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/oT5CAvd.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a09f TUDN vɪx UNIVISION | 1080ᴾ
-http://168.228.44.241:9997/play/a09f/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a09g GUATEVISION | 1080ᴾ
-http://168.228.44.241:9997/play/a09g/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/oT5CAvd.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a09i TUDN vɪx UNIVISION | 1080ᴾ
-http://168.228.44.241:9997/play/a09i/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a09n TELESUR | 1080ᴾ
-http://168.228.44.241:9997/play/a09n/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a09o STUDIO UNIVERSAL | 480ᴾ
-http://168.228.44.241:9997/play/a09o/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a09q DW | 480ᴾ
-http://168.228.44.241:9997/play/a09q/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a09x EJTV ENLACE JUVENIL | 360ᴾ
-http://168.228.44.241:9997/play/a09x/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a09y TV AZTECA LATIDOS | 720ᴾ
-http://168.228.44.241:9997/play/a09y/index.m3u8
-
-
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a003 MN39 MAS NOTICIAS 39 TV | HN 720ᴾ
 http://168.228.44.241:9997/play/a003/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a004 HOLA! TV | 1080ᴾ
 http://168.228.44.241:9997/play/a004/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a006 Canal 6 | HN 720ᴾ
 http://168.228.44.241:9997/play/a006/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a007 SMY 29 TV | HN 1080ᴾ
 http://168.228.44.241:9997/play/a007/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a009 DTEVE | HN 1080ᴾ
 http://168.228.44.241:9997/play/a009/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a010 TELE RITMO | 720ᴾ
 http://168.228.44.241:9997/play/a010/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a011 UNIVERSAL PREMIERE | 1080ᴾ
 http://168.228.44.241:9997/play/a011/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a014 A&E | 1080ᴾ
 http://168.228.44.241:9997/play/a014/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a015 DISCOVERY H&H | 1080ᴾ
@@ -6817,13 +6810,10 @@ http://168.228.44.241:9997/play/a017/index.m3u8
 http://168.228.44.241:9997/play/a018/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a019 DHE | 1080ᴾ
 http://168.228.44.241:9997/play/a019/index.m3u8
-
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a020 LIFETIME | 480ᴾ
 http://168.228.44.241:9997/play/a020/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a021 UNIVERSAL COMEDY | 1080ᴾ
 http://168.228.44.241:9997/play/a021/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a023 ESPN 6 D+ | 1080ᴾ
 http://168.228.44.241:9997/play/a023/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a024 CNN | 540ᴾ
@@ -6836,52 +6826,42 @@ http://168.228.44.241:9997/play/a026/index.m3u8
 http://168.228.44.241:9997/play/a027/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a028 HISTORY | 1080ᴾ
 http://168.228.44.241:9997/play/a028/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a030 CANAL 5 EL LIDER HN | 480ᴾ
 http://168.228.44.241:9997/play/a030/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a031 TOONCAST | 480ᴾ
 http://168.228.44.241:9997/play/a031/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a032 FX | 1080ᴾ
 http://168.228.44.241:9997/play/a032/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a038 TLC | 480ᴾ
 http://168.228.44.241:9997/play/a038/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a039 TV CHILE | 480ᴾ
 http://168.228.44.241:9997/play/a039/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a041 UNE TV | HN 1080ᴾ
 http://168.228.44.241:9997/play/a041/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a045 UNIVISION N+ | 1080ᴾ
 http://168.228.44.241:9997/play/a045/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a046 CONGRESO NACIONAL HN | 1080ᴾ
 http://168.228.44.241:9997/play/a046/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a048 Q'HUBO TV | 720ᴾ
 http://168.228.44.241:9997/play/a048/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a049 CANAL 5 EL LIDER HN | 480ᴾ
 http://168.228.44.241:9997/play/a049/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a052 FOX Central TigoSports | SV 1080ᴾ
 http://168.228.44.241:9997/play/a052/index.m3u8
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a053 FOX Central TigoSports | GT 1080ᴾ
 http://168.228.44.241:9997/play/a053/index.m3u8
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a054 FOX Central TigoSports | 1080ᴾ
 http://168.228.44.241:9997/play/a054/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/MJzuRAN.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a056 RCN NOVELAS | 480ᴾ
 http://168.228.44.241:9997/play/a056/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a057 CINE PREMIUM | 1080ᴾ
 http://168.228.44.241:9997/play/a057/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/oT5CAvd.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a061 TUDN | MX 1080ᴾ (01)
 http://168.228.44.241:9997/play/a061/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/oT5CAvd.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a061 TUDN | MX 1080ᴾ (02)
 http://168.228.44.241:9997/play/a061/index.m4s
 #EXTINF:-1 tvg-logo="https://i.imgur.com/oT5CAvd.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a061 TUDN | MX 1080ᴾ (03)
 http://168.228.44.241:9997/play/a061/index.mpd
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a063 DHE | 480ᴾ
 http://168.228.44.241:9997/play/a063/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a064 STUDIO UNIVERSAL | 1080ᴾ
@@ -6892,26 +6872,20 @@ http://168.228.44.241:9997/play/a065/index.m3u8
 http://168.228.44.241:9997/play/a066/index.m3u8
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a067 FOX Central TigoSports | 1080ᴾ
 http://168.228.44.241:9997/play/a067/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a069 FILM & ARTS | 1080ᴾ
 http://168.228.44.241:9997/play/a069/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a071 A3S A3SERIESINT | 480ᴾ
 http://168.228.44.241:9997/play/a071/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/CNN-International-Logo.svg/960px-CNN-International-Logo.svg.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇺🇸a073 CNN International EN | 480ᴾ
 http://168.228.44.241:9997/play/a073/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a074 TV? | 480ᴾ
 http://168.228.44.241:9997/play/a074/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a075 RUMBA TV | 1080ᴾ
 http://168.228.44.241:9997/play/a075/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a077 LAS ESTRELLAS | 480ᴾ
 http://168.228.44.241:9997/play/a077/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a078 DISTRITO COMEDIA | 1080ᴾ
 http://168.228.44.241:9997/play/a078/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a085 TELECEIBA INT CANAL 7 HN | 480ᴾ
 http://168.228.44.241:9997/play/a085/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a086 TV AZTECA GUATE | 1080ᴾ
@@ -6922,6 +6896,7 @@ http://168.228.44.241:9997/play/a087/index.m3u8
 http://168.228.44.241:9997/play/a088/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇺🇸a092 ESPN 4 | MX 1080ᴾ
 http://168.228.44.241:9997/play/a092/index.m3u8
+
 
 
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01m PASIONES | 1080ᴾ
@@ -6965,8 +6940,34 @@ http://168.228.44.241:9997/play/a06y/index.m3u8
 
 
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Sr3EoK5.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a09d UNIVISION 23 WLTV-DT N+ | 720ᴾ
+http://168.228.44.241:9997/play/a09d/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a09e UNIMAS Mountain N+ | 1080ᴾ
+http://168.228.44.241:9997/play/a09e/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/oT5CAvd.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a09f TUDN vɪx UNIVISION | 1080ᴾ
+http://168.228.44.241:9997/play/a09f/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a09g GUATEVISION | 1080ᴾ
+http://168.228.44.241:9997/play/a09g/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/oT5CAvd.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a09i TUDN vɪx UNIVISION | 1080ᴾ
+http://168.228.44.241:9997/play/a09i/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a09n TELESUR | 1080ᴾ
+http://168.228.44.241:9997/play/a09n/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a09o STUDIO UNIVERSAL | 480ᴾ
+http://168.228.44.241:9997/play/a09o/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a09q DW | 480ᴾ
+http://168.228.44.241:9997/play/a09q/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a09x EJTV ENLACE JUVENIL | 360ᴾ
+http://168.228.44.241:9997/play/a09x/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a09y TV AZTECA LATIDOS | 720ᴾ
+http://168.228.44.241:9997/play/a09y/index.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://imgx.fubo.tv/station_logos/espn-hd-deportes-c.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0dz ESPN DEPORTES HD | 720ᴾ 
+http://168.228.44.241:9997/play/a0dz/index.m3u8
 #EXTINF:-1 tvg-logo="https://imgx.fubo.tv/station_logos/espn-hd-deportes-c.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0dz ESPN DEPORTES HD | 720ᴾ x
 http://168.228.44.241:9998/play/a0dz/index.m3u8
+
 
 
 
@@ -6978,6 +6979,12 @@ https://mediaserver.abnvideos.com/streams/abnbiblemovies.m3u8
 https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",✝️ᴱˣᵀᴿᴱᴹᴬᴛv🇪🇸  181.78.8 📺✝🙏🏻Reload PLAYLIST Daily🙏🏻✝🎦
 http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0ab GOLDEN EDGE | 1080ᴾ
+http://181.78.8.199:8000/play/a0ab/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0ac ENTERTAINMENT! E! | 1080ᴾ
+http://181.78.8.199:8000/play/a0ac/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0cb WB TV | 1080ᴾ
@@ -7028,10 +7035,6 @@ http://181.78.8.199:8000/play/a0cx/index.m3u8
 http://181.78.8.199:8000/play/a0cy/index.m3u8
 
 
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0ab GOLDEN EDGE | 1080ᴾ
-http://181.78.8.199:8000/play/a0ab/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0ac ENTERTAINMENT! E! | 1080ᴾ
-http://181.78.8.199:8000/play/a0ac/index.m3u8
 
 
 
@@ -7066,8 +7069,6 @@ http://181.78.14.26:4000/play/a01g/index.m3u8
 http://181.78.14.26:4000/play/a01j/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/AqROJkn.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01k TNT | 480ᴾ x
 http://181.78.14.26:4000/play/a01k/index.m3u8
-
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/AqROJkn.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01l ✝ABN | 1080ᴾ
 http://181.78.14.26:4000/play/a01l/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/AqROJkn.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01n ✝CRISTOVISION | 480ᴾ
@@ -7078,37 +7079,34 @@ http://181.78.14.26:4000/play/a01o/index.m3u8
 http://181.78.14.26:4000/play/a01p/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/AqROJkn.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01q CITY TV CO | 1080ᴾ
 http://181.78.14.26:4000/play/a01q/index.m3u8
-
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/AqROJkn.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01v CANAL CONGRESO COL | 480ᴾ x
 http://181.78.14.26:4000/play/a01v/index.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/AqROJkn.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a02l DISCOVERY ANIMAL PLANET | 720ᴾ x
 http://181.78.14.26:4000/play/a02l/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/AqROJkn.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a02q ESPN | 720ᴾ x
 http://181.78.14.26:4000/play/a02q/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a02r CARACOL CO | 1080ᴾ 
 http://181.78.14.26:4000/play/a02r/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/AqROJkn.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a02t RCN CO | 1080ᴾ
 http://181.78.14.26:4000/play/a02t/index.m3u8u
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/AqROJkn.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a02u DISCOVERY H&H | 720ᴾ x
 http://181.78.14.26:4000/play/a02u/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/AqROJkn.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a02v FOOD NETWORK | 720ᴾ x
 http://181.78.14.26:4000/play/a02v/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/AqROJkn.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a02w DISCOVERY SCIENCE | 720ᴾ 
 http://181.78.14.26:4000/play/a02w/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/AqROJkn.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a02x TELEMUNDO INTERNACIONAL | 1080ᴾ
 http://181.78.14.26:4000/play/a02x/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/AqROJkn.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a02y TLC | 720ᴾ x
 http://181.78.14.26:4000/play/a02y/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/AqROJkn.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a02z DISCOVERY TURBO | 720ᴾ 
 http://181.78.14.26:4000/play/a02z/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/QpDkrmT.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a04d TCM | 1080ᴾ
 http://181.78.14.26:4000/play/a04d/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/SrMPTfc.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07m RCN HD2 | 1080ᴾ
 http://181.78.14.26:4000/play/a07m/index.m3u8
 
@@ -7130,7 +7128,6 @@ http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
 http://181.78.79.131:8000/play/a0q2
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0q8 TUVES CL | 480ᴾ
 http://181.78.79.131:8000/play/a0q8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0q9 TNT Sports Premium Argentina HD | 1080ᴾ
 http://181.78.79.131:8000/play/a0q9
 
@@ -7161,29 +7158,24 @@ http://181.78.106.127:5000/play/a002/index.m3u8
 http://181.78.106.127:5000/play/a003/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a004 HTV | ˢᴰ480ᴾ
 http://181.78.106.127:5000/play/a004/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a005 UNIVISION | 1080ᴾ (01)
 http://181.78.106.127:5000/play/a005/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a005 UNIVISION | 1080ᴾ (02)
 http://181.78.106.127:5000/play/a005/index.m4s
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a005 UNIVISION | 1080ᴾ (03)
 http://181.78.106.127:5000/play/a005/index.mpd
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a006 LAS ESTRELLAS | 1080ᴾ
 http://181.78.106.127:5000/play/a006/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a007 FOX Central TigoSports | 720ᴾ x
 http://181.78.106.127:5000/play/a007/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a008 TV| 1080ᴾ x
 http://181.78.106.127:5000/play/a008/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a009 FOX Central TigoSports  | 1080ᴾ (01)
 http://181.78.106.127:5000/play/a009/index.m3u8
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a009 FOX Central TigoSports  | 1080ᴾ (02)
 http://181.78.106.127:5000/play/a009/index.m4s
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a009 FOX Central TigoSports  | 1080ᴾ (03)
 http://181.78.106.127:5000/play/a009/index.mpd
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a010 TV| 1080ᴾ x
 http://181.78.106.127:5000/play/a010/index.m3u8
 
@@ -7198,84 +7190,10 @@ https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",✝️ᴱˣᵀᴿᴱᴹᴬᴛv🇪🇸  181.78.197 📺✝🙏🏻Reload PLAYLIST Daily🙏🏻✝🎦
 http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07a GOLDEN PREMIER 2 | 1080ᴾ
-http://181.78.197.59:8000/play/a07a/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07c CARTOON NETWORK | 1080ᴾ
-http://181.78.197.59:8000/play/a07c/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07d HBO | 1080ᴾ
-http://181.78.197.59:8000/play/a07d/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07e HBO 2 | 1080ᴾ
-http://181.78.197.59:8000/play/a07e/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07f HBO+ PLUS | 1080ᴾ
-http://181.78.197.59:8000/play/a07f/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07g HBO FAMILY | 1080ᴾ
-http://181.78.197.59:8000/play/a07g/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07h HBO XTREME | 1080ᴾ
-http://181.78.197.59:8000/play/a07h/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07j CARTOONITO | 1080ᴾ
-http://181.78.197.59:8000/play/a07j/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07k DISNEY JR. | 1080ᴾ
-http://181.78.197.59:8000/play/a07k/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07l EWTN | 1080ᴾ
-http://181.78.197.59:8000/play/a07l/index.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07m HISTORY | 1080ᴾ (01)
-http://181.78.197.59:8000/play/a07m/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07m HISTORY | 1080ᴾ (02)
-http://181.78.197.59:8000/play/a07m/index.m4s
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07m HISTORY | 1080ᴾ (03)
-http://181.78.197.59:8000/play/a07m/index.mpd
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07n ESPN 4 MX | 1080ᴾ (01)
-http://181.78.197.59:8000/play/a07n/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07n ESPN 4 MX | 1080ᴾ (02)
-http://181.78.197.59:8000/play/a07n/index.m4s
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07n ESPN 4 MX | 1080ᴾ (03)
-http://181.78.197.59:8000/play/a07n/index.mpd
-
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07p STAR CHANNEL | 1080ᴾ (01)
-http://181.78.197.59:8000/play/a07p/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07p STAR CHANNEL | 1080ᴾ (02)
-http://181.78.197.59:8000/play/a07p/index.m4s
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07p STAR CHANNEL | 1080ᴾ (03)
-http://181.78.197.59:8000/play/a07p/index.mpd
-
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07q SONY CHANNEL | 1080ᴾ (01)
-http://181.78.197.59:8000/play/a07q/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07q SONY CHANNEL | 1080ᴾ (02)
-http://181.78.197.59:8000/play/a07q/index.m4s
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07q SONY CHANNEL | 1080ᴾ (03)
-http://181.78.197.59:8000/play/a07q/index.mpd
-
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07r CINECANAL | 1080ᴾ (01)
-http://181.78.197.59:8000/play/a07r/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07r CINECANAL | 1080ᴾ (02)
-http://181.78.197.59:8000/play/a07r/index.m4s
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07r CINECANAL | 1080ᴾ (03)
-http://181.78.197.59:8000/play/a07r/index.mpd
-
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07s WB TV | 1080ᴾ
-http://181.78.197.59:8000/play/a07s/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07u TNT | 1080ᴾ
-http://181.78.197.59:8000/play/a07u/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07v DISCOVERY THEATER | 1080ᴾ
-http://181.78.197.59:8000/play/a07v/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07w DISCOVERY H&H | 1080ᴾ
-http://181.78.197.59:8000/play/a07w/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07x KANAL D DRAMA | 1080ᴾ
-http://181.78.197.59:8000/play/a07x/index.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07z ESPN MX | 1080ᴾ (01)
-http://181.78.197.59:8000/play/a07z/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07z ESPN MX | 1080ᴾ (02)
-http://181.78.197.59:8000/play/a07z/index.m4s
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07z ESPN MX | 1080ᴾ (03)
-http://181.78.197.59:8000/play/a07z/index.mpd
 
 
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a062 TELEAMAZONAS EC | 480ᴾ
 http://181.78.197.59:8000/play/a062/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a070 TELEFE | 480ᴾ
 http://181.78.197.59:8000/play/a070/index.m3u8
 
@@ -7369,6 +7287,83 @@ http://181.78.197.59:8000/play/a098/index.m3u8
 
 
 
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07a GOLDEN PREMIER 2 | 1080ᴾ
+http://181.78.197.59:8000/play/a07a/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07c CARTOON NETWORK | 1080ᴾ
+http://181.78.197.59:8000/play/a07c/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07d HBO | 1080ᴾ
+http://181.78.197.59:8000/play/a07d/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07e HBO 2 | 1080ᴾ
+http://181.78.197.59:8000/play/a07e/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07f HBO+ PLUS | 1080ᴾ
+http://181.78.197.59:8000/play/a07f/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07g HBO FAMILY | 1080ᴾ
+http://181.78.197.59:8000/play/a07g/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07h HBO XTREME | 1080ᴾ
+http://181.78.197.59:8000/play/a07h/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07j CARTOONITO | 1080ᴾ
+http://181.78.197.59:8000/play/a07j/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07k DISNEY JR. | 1080ᴾ
+http://181.78.197.59:8000/play/a07k/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07l EWTN | 1080ᴾ
+http://181.78.197.59:8000/play/a07l/index.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07m HISTORY | 1080ᴾ (01)
+http://181.78.197.59:8000/play/a07m/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07m HISTORY | 1080ᴾ (02)
+http://181.78.197.59:8000/play/a07m/index.m4s
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07m HISTORY | 1080ᴾ (03)
+http://181.78.197.59:8000/play/a07m/index.mpd
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07n ESPN 4 MX | 1080ᴾ (01)
+http://181.78.197.59:8000/play/a07n/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07n ESPN 4 MX | 1080ᴾ (02)
+http://181.78.197.59:8000/play/a07n/index.m4s
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07n ESPN 4 MX | 1080ᴾ (03)
+http://181.78.197.59:8000/play/a07n/index.mpd
+
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07p STAR CHANNEL | 1080ᴾ (01)
+http://181.78.197.59:8000/play/a07p/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07p STAR CHANNEL | 1080ᴾ (02)
+http://181.78.197.59:8000/play/a07p/index.m4s
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07p STAR CHANNEL | 1080ᴾ (03)
+http://181.78.197.59:8000/play/a07p/index.mpd
+
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07q SONY CHANNEL | 1080ᴾ (01)
+http://181.78.197.59:8000/play/a07q/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07q SONY CHANNEL | 1080ᴾ (02)
+http://181.78.197.59:8000/play/a07q/index.m4s
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07q SONY CHANNEL | 1080ᴾ (03)
+http://181.78.197.59:8000/play/a07q/index.mpd
+
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07r CINECANAL | 1080ᴾ (01)
+http://181.78.197.59:8000/play/a07r/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07r CINECANAL | 1080ᴾ (02)
+http://181.78.197.59:8000/play/a07r/index.m4s
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07r CINECANAL | 1080ᴾ (03)
+http://181.78.197.59:8000/play/a07r/index.mpd
+
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07s WB TV | 1080ᴾ
+http://181.78.197.59:8000/play/a07s/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07u TNT | 1080ᴾ
+http://181.78.197.59:8000/play/a07u/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07v DISCOVERY THEATER | 1080ᴾ
+http://181.78.197.59:8000/play/a07v/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07w DISCOVERY H&H | 1080ᴾ
+http://181.78.197.59:8000/play/a07w/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07x KANAL D DRAMA | 1080ᴾ
+http://181.78.197.59:8000/play/a07x/index.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07z ESPN MX | 1080ᴾ (01)
+http://181.78.197.59:8000/play/a07z/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07z ESPN MX | 1080ᴾ (02)
+http://181.78.197.59:8000/play/a07z/index.m4s
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a07z ESPN MX | 1080ᴾ (03)
+http://181.78.197.59:8000/play/a07z/index.mpd
+
+
+
+
 
 
 #EXTM3U
@@ -7447,6 +7442,9 @@ http://181.78.211.244:8005/play/a099/index.m3u8
 http://181.78.211.244:8005/play/a099/index.m4s
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a099 NATIONAL GEOGRAPHIC | ˢᴰ480ᴾ (03)
 http://181.78.211.244:8005/play/a099/index.mpd
+
+
+
 
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01h MP MULTIPREMIER | 1080ᴾ (01)
 http://181.78.211.244:8005/play/a01h/index.m3u8
@@ -7537,6 +7535,8 @@ http://181.119.177.253:8000/play/a034/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a035 CANAL 11 REPRETEL | CR 480ᴾ
 http://181.119.177.253:8000/play/a035/index.m3u8
 
+
+
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a03a GOURMET | 480ᴾ
 http://181.119.177.253:8000/play/a03a/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a03b SUN | 480ᴾ
@@ -7561,10 +7561,8 @@ http://181.119.177.253:8000/play/a03l/index.m3u8
 http://181.119.177.253:8000/play/a03m/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a03n CANAL 7 | GT 480ᴾ
 http://181.119.177.253:8000/play/a03n/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a03o CANAL 3 | GT 480ᴾ
 http://181.119.177.253:8000/play/a03o/index.m3u8
-
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a03s A&E | 480ᴾ
 http://181.119.177.253:8000/play/a03s/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a03u DISCOVERY Animal Planet | 480ᴾ
@@ -7575,6 +7573,8 @@ http://181.119.177.253:8000/play/a03w/index.m3u8
 http://181.119.177.253:8000/play/a03x/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a03z SONY CHANNEL | 480ᴾ
 http://181.119.177.253:8000/play/a03z/index.m3u8
+
+
 
 
 #EXTM3U
@@ -7610,6 +7610,9 @@ http://181.224.200.5:2277/play/a036/index.m4s
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a036 LOVE NATURE | 720ᴾ (03)
 http://181.224.200.5:2277/play/a036/index.mpd
 
+
+
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/AqROJkn.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0ak UNIVERSAL TV | 1080ᴾ
 http://181.224.200.5:2277/play/a0ak/index.m3u8
 
@@ -7625,6 +7628,8 @@ http://181.224.200.5:2277/play/a0bj/index.mpd
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/AqROJkn.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0bm NICKELODEON | 1080ᴾ
 http://181.224.200.5:2277/play/a0bm/index.m3u8
+
+
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/AqROJkn.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a00m DISCOVERY ID | 1080ᴾ
@@ -7748,6 +7753,8 @@ http://186.33.57.100:8000/play/a2r5/index.mpd
 
 
 
+
+
 #EXTM3U
 #EXTINF:-1 tvg-name="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/512px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸", ##########  ♥ GROUP 01 📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸 ♥  ##########
 https://mediaserver.abnvideos.com/streams/abnbiblemovies.m3u8
@@ -7825,6 +7832,9 @@ http://209.45.101.130:8040/play/a090/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a091 LIFETIME | 480ᴾ
 http://209.45.101.130:8040/play/a091/index.m3u8
 
+
+
+
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a02w GOLDEN | 1080ᴾ
 http://209.45.101.130:8040/play/a02w/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a02x HISTORY 2 | 480ᴾ
@@ -7896,38 +7906,6 @@ http://209.45.101.130:8040/play/a04y/index.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a04z FOOD NETWORK | 480ᴾ
 http://209.45.101.130:8040/play/a04z/index.m3u8
-
-
-
-
-
-
-
-
-
-
-
-
-#EXTM3U
-#EXTINF:-1 tvg-name="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/512px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸", ##########  ♥ GROUP 01 📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸 ♥  ##########
-https://mediaserver.abnvideos.com/streams/abnbiblemovies.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",✝️ᴱᴺᴸᴬᶜᴱᴛv🇪🇸 ᴛvᴾᴸᵁˢ 🇺🇸  🌐🌎⭐ 01ᵀᵛ📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸 ⭐🌎🌐
-https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",✝️ᴱˣᵀᴿᴱᴹᴬᴛv🇪🇸  Worldᵀᵛ 📺✝🙏🏻Reload PLAYLIST Daily🙏🏻✝🎦
-http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇺🇸Ⓜ² CINEMAX (Czech Republic) | 1080ᴾ
-http://88.212.15.50/live/test_cinemax_hd_hevc/playlist.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇺🇸Ⓜ² DISCOVERY CHANNEL (Czech Republic) | 1080ᴾ
-http://88.212.15.50/live/test_discovery_hd_hevc/playlist.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇺🇸Ⓜ² INVESTIGATION DISCOVERY ID (Czech Republic) | 1080ᴾ
-http://88.212.15.50/live/test_id_hevc_atktv/playlist.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/foLICwL.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇺🇸Ⓜ² DISCOVERY ASIA TAIWAN | 1080ᴾ
-http://125.227.210.55:1004/VideoInput/play.ts
-
 
 
 
@@ -8154,11 +8132,11 @@ http://168.196.127.137:6001/play/a041/index.m3u8
 http://168.196.127.137:6001/play/a042/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a043 TELEVIDA | 480p
 http://168.196.127.137:6001/play/a043/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a044 RNN Canal 27 | RD 480p
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a044 RNN Canal 27 RD | 480p
 http://168.196.127.137:6001/play/a044/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a045 CANAL 8 | CR 480p
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a045 CANAL 8 CR | 480p
 http://168.196.127.137:6001/play/a045/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a046 CANAL 13 | CR 480p
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a046 CANAL 13 CR | 480p
 http://168.196.127.137:6001/play/a046/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a047 EXTRA TV CR | 480p
 http://168.196.127.137:6001/play/a047/index.m3u8
@@ -8188,65 +8166,97 @@ http://168.196.127.137:6001/play/a062/index.m3u8
 http://168.196.127.137:6001/play/a063/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a064 CANAL 11 | 480p
 http://168.196.127.137:6001/play/a064/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a065 CANAL 6 TCS | SV 480p
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a065 CANAL 6 TCS SV | 480p
 http://168.196.127.137:6001/play/a065/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a066 CANAL 12 | SV 480p
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a066 CANAL 12 SV | 480p
 http://168.196.127.137:6001/play/a066/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a067 STVE TELEBASICA | HN 480p
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a067 STVE TELEBASICA HN | 480p
 http://168.196.127.137:6001/play/a067/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a068 DIGITAL QUINCE RD | 480p
 http://168.196.127.137:6001/play/a068/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a069 CDN DEPORTES | 480p
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a069 CDN DEPORTES RD | 480p
 http://168.196.127.137:6001/play/a069/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a070 MC | 480p
 http://168.196.127.137:6001/play/a070/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a071 ESNE | 480p
 http://168.196.127.137:6001/play/a071/index.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a073 DEPORTES TVC TELEVICENTRO | HN 480p
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a073 DEPORTES TVC TELEVICENTRO HN | 480p (01)
 http://168.196.127.137:6001/play/a073/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a074 CANAL ANTIGUA | HN 480p
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a073 DEPORTES TVC TELEVICENTRO HN | 480p (02)
+http://168.196.127.137:6001/play/a073/index.m4s
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a073 DEPORTES TVC TELEVICENTRO HN | 480p (03)
+http://168.196.127.137:6001/play/a073/index.mpd
+
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a074 CANAL ANTIGUA HN | 480p
 http://168.196.127.137:6001/play/a074/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a075 TV AZTECA GUATE | GT 480p
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a075 TV AZTECA GUATEMALA | 480p
 http://168.196.127.137:6001/play/a075/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a076 CANAL 7 | GT 480p
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a076 CANAL 7 GT | 480p
 http://168.196.127.137:6001/play/a076/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a077 CANAL 3 GT | 480p
 http://168.196.127.137:6001/play/a077/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a078 CANAL 4 TCS | SV 480p
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a078 CANAL 4 TCS SV | 480p
 http://168.196.127.137:6001/play/a078/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a079 CANAL 2 TCS | SV 480p
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a079 CANAL 2 TCS SV | 480p
 http://168.196.127.137:6001/play/a079/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a080 TVO Canal 23 | SV 480p
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a080 TVO Canal 23 SV | 480p
 http://168.196.127.137:6001/play/a080/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a081 CANAL 9 CONGRESO REPUBLICA | GT 480p
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a081 CANAL 9 CONGRESO REPUBLICA GT | 480p
 http://168.196.127.137:6001/play/a081/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a082 LA RED TV | GT 480p
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a082 LA RED TV GT | 480p
 http://168.196.127.137:6001/play/a082/index.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a086 TVM | SV 480p
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a086 TVM SV | 480p
 http://168.196.127.137:6001/play/a086/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a087 TSi TVC | HN 480p
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a087 TSi TVC HN | 480p
 http://168.196.127.137:6001/play/a087/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a088 TELECADENA 7/4 | HN 480p
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a088 TELECADENA 7/4 HN | 480p
 http://168.196.127.137:6001/play/a088/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a089 DISCOVERY KIDS | 480p
 http://168.196.127.137:6001/play/a089/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a090 ESPN 2 MX | 1080p
+
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a090 ESPN 2 MX | 1080p (01)
 http://168.196.127.137:6001/play/a090/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a091 ESPN 3 MX | 1080p
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a090 ESPN 2 MX | 1080p (02)
+http://168.196.127.137:6001/play/a090/index.m4s
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a090 ESPN 2 MX | 1080p (03)
+http://168.196.127.137:6001/play/a090/index.mpd
+
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a091 ESPN 3 MX | 1080p (01)
 http://168.196.127.137:6001/play/a091/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a092 ESPN 6 | 1080p
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a091 ESPN 3 MX | 1080p (02)
+http://168.196.127.137:6001/play/a091/index.m4s
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a091 ESPN 3 MX | 1080p (03)
+http://168.196.127.137:6001/play/a091/index.mpd
+
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a092 ESPN 6 | 1080p (01)
 http://168.196.127.137:6001/play/a092/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a092 ESPN 6 | 1080p (02)
+http://168.196.127.137:6001/play/a092/index.m4s
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a092 ESPN 6 | 1080p (03)
+http://168.196.127.137:6001/play/a092/index.mpd
+
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a093 NATIONAL GEOGRAPHIC | 1080p
 http://168.196.127.137:6001/play/a093/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/TNT_Series_Logo_2016.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a095 TNT SERIES | LATAM 1080p
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/TNT_Series_Logo_2016.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a095 TNT SERIES | 1080p
 http://168.196.127.137:6001/play/a095/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a096 DISCOVERY CHANNEL | 1080p
+
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a096 DISCOVERY CHANNEL | 1080p (01)
 http://168.196.127.137:6001/play/a096/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/yNFmUkE.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a097 DISCOVERY WORLD | 1080p
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a096 DISCOVERY CHANNEL | 1080p (02)
+http://168.196.127.137:6001/play/a096/index.m4s
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a096 DISCOVERY CHANNEL | 1080p (03)
+http://168.196.127.137:6001/play/a096/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/yNFmUkE.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a097 DISCOVERY WORLD | 1080p (01)
 http://168.196.127.137:6001/play/a097/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/yNFmUkE.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a097 DISCOVERY WORLD | 1080p (02)
+http://168.196.127.137:6001/play/a097/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/yNFmUkE.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a097 DISCOVERY WORLD | 1080p (03)
+http://168.196.127.137:6001/play/a097/index.mpd
+
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a098 PASIONES | 1080p
 http://168.196.127.137:6001/play/a098/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a099 UNIVISION | 1080p
