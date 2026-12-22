@@ -240,6 +240,14 @@ http://mains.services:2086/live/3003556325/2772007/96707.ts
 #EXTINF:-1 tvg-logo="https://i.ibb.co/n1rKH1b/Telemundo.jpg" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇪🇸☆ TELEMUNDO 51 (WSCV) Miami FORT LAUDERDALE FLORIDA | 720ᴾ (opt3)  
 http://mains.services:2086/507Vej3h3S/4632273/96707
 
+#EXTINF:-1 group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇪🇸☆ TELEMUNDO | 1080ᴾ (opt1) 
+http://mains.best:2086/3003556325/2772007/92603
+#EXTINF:-1 group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇪🇸☆ TELEMUNDO | 1080ᴾ (opt2) 
+http://mains.services:2086/507Vej3h3S/4632273/92603
+#EXTINF:-1 group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇪🇸☆ TELEMUNDO | 1080ᴾ (opt3) 
+http://mains.services:2086/640939802963/IDC01478!/92603
+
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/thzyCD2/R5nlu-MTrnpb-YDK-D-S64-WF7fnkfizk29-ry-t0-Ow-Ycs7z2-Eo-A5-Xzx-AQ8-Zx-Vlmwzut-U-w512-h512-rw.webp" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇪🇸☆ TELEMUNDO 49 (WRMD) TAMPA FLORIDA | 720ᴾ (opt1)
 http://mains.services:2086/live/640939802963/IDC01478!/96708.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/thzyCD2/R5nlu-MTrnpb-YDK-D-S64-WF7fnkfizk29-ry-t0-Ow-Ycs7z2-Eo-A5-Xzx-AQ8-Zx-Vlmwzut-U-w512-h512-rw.webp" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇪🇸☆ TELEMUNDO 49 (WRMD) TAMPA FLORIDA | 720ᴾ (opt2)
@@ -15064,210 +15072,88 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=426
 
 
 
-
-#EXTINF:-1,tvg-logo="https://i.imgur.com/9MxlzJK.png" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",✝️ᴛʙɴᵀᵛ  🇺🇸 D 🇪🇸  ⭐🌎 ɪᴘᴛv📺DOCUMENTARY🇺🇸 🌎⭐
+#EXTINF:-1,tvg-logo="https://i.imgur.com/9MxlzJK.png" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",✝️ᴛʙɴᵀᵛ  🇺🇸 DISCOVERY 🇪🇸  ⭐🌎 ɪᴘᴛv📺DOCUMENTARY🇺🇸 🌎⭐
 https://streamer1.nexgen.bz/TBN/index.m3u8
 #EXTINF:-1,tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",✝️ᴅᴀʏsᴛᴀʀᵀᵛ  🇨🇭🙏🏻 Rᴇʟᴏᴀd Pʟᴀyʟɪsᴛ Daily 🙏🏻🇨🇭
 http://tvusa.ddns.net:25461/goulart.gus@gmail.com/8dba4cc30af060ed6c432cfb87c5735adb72681fbf9aa7add829afacd7e168ced0e8f7336b29e712e7dbfab8dcb0e15443d3b0a13f1e95c16524c37882c4e45e/436
 
-#EXTINF:-1 tvg-logo="https://image.roku.com/developer_channels/prod/b2a80f0a20fc338f22a8289f23d20d19d958470ff1b8df3845c57cbc54ec1245.png" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸☑ ᶜᴬᴺᴬᴸDuck Hunting TV | Sports
-https://main.duckhunting.playout.vju.tv/duckhuntingtv/main.m3u8
 
-#EXTINF:-1 tvg-id=“Destination_America.us" tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸Ⓜ² DESTINATION_AMERICA_USA | 1080ᴾ
-http://23.237.104.106:8080/USA_DESTINATION_AMERICA/index.m3u8
-#EXTINF:-1 tvg-id=“Science_Channel.us" tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸Ⓜ² Discovery SCIENCE_USA | 1080ᴾ
-http://23.237.104.106:8080/USA_SCIENCE/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0ch DISCOVERY ID | LAT South 480ᴾ
+http://38.65.175.84:8000/play/a0ch/index.m3u8
 
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a041 DISCOVERY ID | LAT 480ᴾ
+http://45.171.64.30:6060/play/a041/index.m3u8
 
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0lz Discovery ANIMAL PLANET | ˢᵈ480ᴾ (01)
-http://181.224.255.210:8001/play/a0lz/index.m3u8?hls
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0lz Discovery ANIMAL PLANET | ˢᵈ480ᴾ (02)
-http://181.224.255.210:8001/play/a0lz/index.m3u
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0lz Discovery ANIMAL PLANET | ˢᵈ480ᴾ (03)
-http://181.224.255.210:8001/play/a0lz/index.mpd
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0lz Discovery ANIMAL PLANET | ˢᵈ480ᴾ (04)
-http://181.224.255.210:8001/play/a0lz/index.m4s
-
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸◉² DISCOVERY_TURBO | LAT 720ᴾ
-https://streaming.onnethn.com/DISCOVERY_TURBO/playlist.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸◉² ID INVESTIGATION DISCOVERY | LAT 720ᴾ
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸◉² DISCOVERY ID | LAT 720ᴾ (01)
 https://streaming.onnethn.com/ID/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸◉² DISCOVERY ID | LAT 720ᴾ (02)
+https://streaming.onnethn.com/ID/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸◉² DISCOVERY ID | LAT 720ᴾ (03)
+https://streaming.onnethn.com/ID/mono.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸Ⓜ² Discovery Animal Planet | LAT 1080ᴾ
-http://15.204.246.24:8080/AnimalPlanetHD/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸Ⓜ² Discovery Kids | LAT 1080ᴾ
-http://15.204.246.24:8080/DiscoveryKidsHD/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸Ⓜ² Discovery Theater | LAT 1080ᴾ
-http://15.204.246.24:8080/DiscoveryTheaterHD/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸Ⓜ² Discovery World | LAT 1080ᴾ
-http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸Ⓜ² DISCOVERY ID US | 1080ᴾ (01)
+http://212.5.144.156:8080/id/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸Ⓜ² DISCOVERY ID US | 1080ᴾ (02)
+http://212.5.144.156:8080/id/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸Ⓜ² Discovery ANIMAL PLANET US | 720ᴾ
-http://41.205.93.154/ANIMALPLANET/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸Ⓜ² DISCOVERY TURBO US | 720ᴾ
-http://41.205.93.154/ESPNNEWS/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸41 DISCOVERY ID | LAT South 1080ᴾ
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/41.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a00h DISCOVERY ID | LAT 1080ᴾ
+http://38.134.250.110:8000/play/a00h/index.m3u8
+
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY ID | 720ᴾ | DUAL-AUDIO
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/29546.ts
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY ID | 480ᴾ
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/29615.ts
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY ID | 1080ᴾ
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/965.ts
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY ID | 720ᴾ
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/966.ts
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY ID | 720ᴾ
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/1001.ts
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY ID MX | 1080ᴾ
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/100217.ts
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY ID MX | 720ᴾ
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/100218.ts
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY ID MX | 720ᴾ
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/100219.ts
+
+
+
+
+
+
+
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a032 DISCOVERY CHANNEL | LAT 480ᴾ
+http://45.171.64.30:6060/play/a032/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_lo-go.svg.png" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸Ⓜ² DISCOVERY CHANNEL US | 1080ᴾ (01)
 http://212.5.144.156:8080/discovery/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_lo-go.svg.png" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸Ⓜ² DISCOVERY CHANNEL US | 1080ᴾ (02)
 http://212.5.144.156:8080/discovery/playlist.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸Ⓜ² INVESTIGATION DISCOVERY US | 1080ᴾ (01)
-http://212.5.144.156:8080/id/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸Ⓜ² INVESTIGATION DISCOVERY US | 1080ᴾ (02)
-http://212.5.144.156:8080/id/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸20 DISCOVERY CHANNEL | LAT South 1080ᴾ
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/20.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸21 DISCOVERY THEATER | LAT South 1080ᴾ
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/21.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸39 DISCOVERY HOME & HEALTH | LAT South 1080ᴾ
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸41 DISCOVERY ID | LAT South 1080ᴾ
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/41.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸102 DW ES | LAT South 1080ᴾ
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/102.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0ch DISCOVERY KIDS | LAT Mexico 480ᴾ
-http://38.65.175.84:8000/play/a0an/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0ch DISCOVERY ID | LAT South 480ᴾ
-http://38.65.175.84:8000/play/a0ch/index.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a003 DISCOVERY KIDS | LAT 1080ᴾ
-http://38.134.250.110:8000/play/a003/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a00c DHE | LAT 1080ᴾ
-http://38.134.250.110:8000/play/a00c/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a00h DISCOVERY ID | LAT 1080ᴾ
-http://38.134.250.110:8000/play/a00h/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a00j DISCOVERY ANIMAL PLANET | LAT 1080ᴾ
-http://38.134.250.110:8000/play/a00j/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a00k DISCOVERY CHANNEL | LAT 1080ᴾ
 http://38.134.250.110:8000/play/a00k/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a00l DISCOVERY H&H | LAT 1080ᴾ
-http://38.134.250.110:8000/play/a00l/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a01y DISCOVERY TURBO | LAT 1080ᴾ
-http://38.134.250.110:8000/play/a01y/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a01s DISTRITO COMEDIA | LAT 1080ᴾ
-http://38.134.250.110:8000/play/a01s/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a01y DISCOVERY TURBO | LAT 1080ᴾ
-http://38.134.250.110:8000/play/a01y/index.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a034 DHE | LAT 1080ᴾ
-http://38.224.231.176:8000/play/a034/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a096 DISCOVERY KIDS | LAT 1080ᴾ
-http://38.224.231.176:8000/play/a096/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a01j Discovery Kids | LAT Chile 1080ᴾ
-http://38.224.231.176:8000/play/a01j/index.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a007 DISCOVERY SCIENCE | LAT 480ᴾ
-http://45.171.64.30:6060/play/a007/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a032 DISCOVERY CHANNEL | LAT 480ᴾ
-http://45.171.64.30:6060/play/a032/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a033 DISCOVERY ANIMAL PLANET | LAT 480ᴾ
-http://45.171.64.30:6060/play/a033/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a040 DISCOVERY H&H | LAT 480ᴾ
-http://45.171.64.30:6060/play/a040/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a041 DISCOVERY ID | LAT 480ᴾ
-http://45.171.64.30:6060/play/a041/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a03j DISCOVERY THEATER | LATAM 1080ᴾ
-http://45.171.64.30:6060/play/a03j/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a03k DISCOVERY H&H | LATAM 1080ᴾ
-http://45.171.64.30:6060/play/a03k/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a03v DISCOVERY KIDS | LATAM 1080ᴾ
-http://45.171.64.30:6060/play/a03v/index.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a062 DISCOVERY TURBO | LAT 480ᴾ
-http://138.59.227.20:8000/play/a062/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a074 DISCOVERY THEATER | LAT 1080ᴾ
-http://138.59.227.20:8000/play/a074/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a076 DISCOVERY WORLD | LAT 1080ᴾ
-http://138.59.227.20:8000/play/a076/index.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a015 DISCOVERY H&H | LAT 1080ᴾ
-http://168.228.44.241:9997/play/a015/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a017 DISCOVERY ANIMAL PLANET | LAT 1080ᴾ
-http://168.228.44.241:9997/play/a017/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a019 DHE | LAT 1080ᴾ
-http://168.228.44.241:9997/play/a019/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a063 DHE | LAT 480ᴾ
-http://168.228.44.241:9997/play/a063/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a078 DISTRITO COMEDIA | LAT 1080ᴾ
-http://168.228.44.241:9997/play/a078/index.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0ci DISCOVERY TURBO | LATAM 1080ᴾ
-http://181.78.8.199:8000/play/a0ci/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/AqROJkn.png" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a00w DISCOVERY KIDS | LAT 480ᴾ
-http://181.78.14.26:4000/play/a00w/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/AqROJkn.png" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a02l DISCOVERY ANIMAL PLANET | LAT 720ᴾ
-http://181.78.14.26:4000/play/a02l/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/AqROJkn.png" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a02u DISCOVERY H&H | LAT 720ᴾ
-http://181.78.14.26:4000/play/a02u/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/AqROJkn.png" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a02w DISCOVERY SCIENCE | LAT 720ᴾ
-http://181.78.14.26:4000/play/a02w/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/AqROJkn.png" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a02z DISCOVERY TURBO | LAT 720ᴾ
-http://181.78.14.26:4000/play/a02z/index.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a07v DISCOVERY THEATER | LAT 1080ᴾ
-http://181.78.197.59:8000/play/a07v/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a07w DISCOVERY H&H | LAT 1080ᴾ
-http://181.78.197.59:8000/play/a07w/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a078 DISCOVERY KIDS | LAT 1080ᴾ
-http://181.78.197.59:8000/play/a078/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a086 DISCOVERY CHANNEL | LAT 1080ᴾ
 http://181.78.197.59:8000/play/a086/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a087 DISCOVERY WORLD | LAT 1080ᴾ
-http://181.78.197.59:8000/play/a087/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/AqROJkn.png" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0bj DISCOVERY THEATER | LAT 1080p
-http://181.224.200.5:2277/play/a0bj/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/AqROJkn.png" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a00o DISCOVERY KIDS | LAT 1080p
-http://181.224.200.5:2277/play/a00o/index.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸Ⓜ² INVESTIGATION DISCOVERY HUN | 1080ᴾ xx
-http://88.212.7.14/live/id_hun/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸Ⓜ² DISCOVERY CHANNEL (Hungary) | 720ᴾ xx
-http://88.212.7.14/live/discovery_hungary/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸Ⓜ² DISCOVERY CHANNEL (Czech Republic) | 1080ᴾ
-http://88.212.15.50/live/test_discovery_hd_hevc/playlist.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸Ⓜ² INVESTIGATION DISCOVERY ID (Czech Republic) | 1080ᴾ
-http://88.212.15.50/live/test_id_hevc_atktv/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/foLICwL.png" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸Ⓜ² DISCOVERY ASIA TAIWAN | 1080ᴾ
-http://125.227.210.55:1004/VideoInput/play.ts
-
-#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002E9L1W.png?lock=720x540" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸Ⓜ² DISCOVERY CHANNEL (India) | 720ᴾ
-https://drk6xq0vhn.gpcdn.net/live/discovery_hd_abr/index.m3u8
-#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002E9L1W.png?lock=720x540" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸Ⓜ² DISCOVERY CHANNEL (India) | 480ᴾ
-https://drk6xq0vhn.gpcdn.net/live/discovery_sd_abr/index.m3u8
-#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s159107_ld_h15_aa.png?lock=720x540" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸Ⓜ² DISCOVERY SCIENCE | 720ᴾ
-https://drk6xq0vhn.gpcdn.net/live/discovery_science_abr/index.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸Ⓜ² DISCOVERY TURBO (India) | 480ᴾ
-https://drk6xq0vhn.gpcdn.net/live/discovery_turbo_abr/index.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸Ⓜ² DISCOVERY KIDS | 480ᴾ
-https://drk6xq0vhn.gpcdn.net/live/discovery_kids_abr/index.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸Ⓜ² INVESTIGATION DISCOVERY ID (India) | 720ᴾ
-https://drk6xq0vhn.gpcdn.net/live/id_hd_abr/index.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸177 Discovery Channel (Russia) | 1080ᴾ
-http://stream.mcquack.net/177/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸205 INVESTIGATION DISCOVERY (Russia) | 1080ᴾ
-http://stream.mcquack.net/205/index.m3u8
-
-
-
-#EXTINF:-1,group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸☆ DISCOVERY CHANNEL FHD (opt1)
+#EXTINF:-1,group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸☆ DISCOVERY CHANNEL | 720ᴾ (opt1) 
 http://mains.best:2086/3003556325/2772007/64162
-#EXTINF:-1,group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸☆ DISCOVERY CHANNEL FHD (opt2)
+#EXTINF:-1,group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸☆ DISCOVERY CHANNEL | 720ᴾ (opt2)
 http://mains.services:2086/640939802963/IDC01478!/64162
-#EXTINF:-1,group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸☆ DISCOVERY CHANNEL FHD (opt3)
+#EXTINF:-1,group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸☆ DISCOVERY CHANNEL | 720ᴾ (opt3)
 http://mains.services:2086/507Vej3h3S/4632273/64162
 
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸☆ DISCOVERY CHANNEL EN ESPANOL (opt1) 
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸☆ DISCOVERY CHANNEL EN ESPANOL | 1080ᴾ (opt1) 
 http://mains.services:2086/3003556325/2772007/66567
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸☆ DISCOVERY CHANNEL EN ESPANOL (opt2) 
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸☆ DISCOVERY CHANNEL EN ESPANOL | 1080ᴾ (opt2) 
 http://mains.services:2086/507Vej3h3S/4632273/66567
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸☆ DISCOVERY CHANNEL EN ESPANOL (opt3) 
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸☆ DISCOVERY CHANNEL EN ESPANOL | 1080ᴾ (opt3) 
 http://mains.services:2086/640939802963/IDC01478!/66567 
 
 #EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸☆ DISCOVERY CHANNEL EN ESPANOL | 720ᴾ (opt1) 
@@ -15277,54 +15163,6 @@ http://mains.services:2086/507Vej3h3S/4632273/92605
 #EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸☆ DISCOVERY CHANNEL EN ESPANOL | 720ᴾ (opt3) 
 http://mains.services:2086/640939802963/IDC01478!/92605
 
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸⚽ DISCOVERY Channel ES (opt1) 
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.es.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸⚽ DISCOVERY Channel ES (opt2) 
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.es.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸⚽ DISCOVERY Channel ES (opt3)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.es.m3u8
-
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸⚽ DISCOVERY CHANNEL LAT MX (opt1)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.channel.mx.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸⚽ DISCOVERY CHANNEL LAT MX (opt2)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.channel.mx.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸⚽ DISCOVERY CHANNEL LAT MX (opt3)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.channel.mx.m3u8
-
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸⚽ DISCOVERY CHANNEL CO (opt1)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.channel.co.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸⚽ DISCOVERY CHANNEL CO (opt2)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.channel.co.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸⚽ DISCOVERY CHANNEL CO (opt3)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.channel.co.m3u8
-
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸⚽ DISCOVERY CHANNEL UK (opt1)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.uk.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸⚽ DISCOVERY CHANNEL UK (opt2)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.uk.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸⚽ DISCOVERY CHANNEL UK (opt3)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.uk.m3u8
-
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸⚽ DISCOVERY CHANNEL RS (opt1)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.channel.rs.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸⚽ DISCOVERY CHANNEL RS (opt2)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.channel.rs.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸⚽ DISCOVERY CHANNEL RS (opt3)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.channel.rs.m3u8
-
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸⚽ DISCOVERY CHANNEL RU (opt1)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.channel.ru.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸⚽ DISCOVERY CHANNEL RU (opt2)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.channel.ru.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸⚽ DISCOVERY CHANNEL RU (opt3)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.channel.ru.m3u8
-
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸⚽ DISCOVERY CHANNEL DE (opt1)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.channel.de.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸⚽ DISCOVERY CHANNEL DE (opt2)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.channel.de.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸⚽ DISCOVERY CHANNEL DE (opt3)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.channel.de.m3u8
 
 #EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0m0 DISCOVERY CHANNEL | 1080ᴾ (01)
 http://181.224.255.210:8001/play/a0m0/index.m3u8?hls
@@ -15336,305 +15174,35 @@ http://181.224.255.210:8001/play/a0m0/index.mpd
 http://181.224.255.210:8001/play/a0m0/index.m4s
 
 
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY CHANNEL *HD | DUAL-AUDIO
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY CHANNEL | 720ᴾ | DUAL-AUDIO
 http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/29527.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY CHANNEL *LQ
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY CHANNEL | 480ᴾ
 http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/29589.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY CHANNEL *FHD
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY CHANNEL | 480ᴾ
 http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/978.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY CHANNEL *HD
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY CHANNEL | 720ᴾ
 http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/1016.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY CHANNEL *HQ
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY CHANNEL | 386ᴾ
 http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/1004.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY CHANNEL MX *FHD
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY CHANNEL MX | 1080ᴾ
 http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/100211.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY CHANNEL MX *HD
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY CHANNEL MX | 576ᴾ
 http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/100212.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY CHANNEL MX *HQ
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY CHANNEL MX | 576ᴾ
 http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/100213.ts
 
 
 
-#EXTINF:-1,group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸☆ DISCOVERY FAMILY FHD (opt1)
-http://mains.best:2086/3003556325/2772007/64132
-#EXTINF:-1,group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸☆ DISCOVERY FAMILY FHD (opt2)
-http://mains.services:2086/640939802963/IDC01478!/64132
-#EXTINF:-1,group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸☆ DISCOVERY FAMILY FHD (opt3)
-http://mains.services:2086/507Vej3h3S/4632273/64132
-
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸☆ DISCOVERY FAMILIA (opt1) 
-http://mains.services:2086/3003556325/2772007/66566
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸☆ DISCOVERY FAMILIA (opt2) 
-http://mains.services:2086/507Vej3h3S/4632273/66566
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸☆ DISCOVERY FAMILIA (opt3) 
-http://mains.services:2086/640939802963/IDC01478!/66566 
-
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸⚽ DISCOVERY FAMILIA US (opt1)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.familia.us.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸⚽ DISCOVERY FAMILIA US (opt2)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.familia.us.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸⚽ DISCOVERY FAMILIA US (opt3)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.familia.us.m3u8
-
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸⚽ Discovery Family Channel US (opt01)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.family.channel.us.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸⚽ Discovery Family Channel US (opt02)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.family.channel.us.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸⚽ Discovery Family Channel US (opt03)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.family.channel.us.m3u8
-
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY FAMILIA *FHD
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/67379.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY FAMILIA *HD
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/67377.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY FAMILIA *HQ
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/67378.ts
 
 
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸Ⓜ² Discovery World | LAT 1080ᴾ
+http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8
 
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a076 DISCOVERY WORLD | LAT 1080ᴾ
+http://138.59.227.20:8000/play/a076/index.m3u8
 
-
-
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸⚽ DISCOVERY HISTORY UK (opt1)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.history.uk.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸⚽ DISCOVERY HISTORY UK (opt2)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.history.uk.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸⚽ DISCOVERY HISTORY UK (opt3)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.history.uk.m3u8
-
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸☆ DISCOVERY H&H | 360ᴾ (opt1) 
-http://mains.best:2086/3003556325/2772007/92603
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸☆ DISCOVERY H&H | 360ᴾ (opt2) 
-http://mains.services:2086/507Vej3h3S/4632273/92603
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸☆ DISCOVERY H&H | 360ᴾ (opt3) 
-http://mains.services:2086/640939802963/IDC01478!/92603
-
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0st Discovery H&H | ˢᵈ480ᴾ (01)
-http://181.224.255.210:8001/play/a0st/index.m3u8?hls
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0st Discovery H&H | ˢᵈ480ᴾ (02)
-http://181.224.255.210:8001/play/a0st/index.m3u
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0st Discovery H&H | ˢᵈ480ᴾ (03)
-http://181.224.255.210:8001/play/a0st/index.mpd
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0st Discovery H&H | ˢᵈ480ᴾ (04)
-http://181.224.255.210:8001/play/a0st/index.m4s
-
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY H&H *HD | DUAL-AUDIO
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/29528.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY H&H *LQ
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/29590.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY H&H *FHD
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/976.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY H&H *HD
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/1032.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY H&H *HQ
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/1002.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY H&H MX *FHD
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/100214.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY H&H MX *HD
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/100215.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY H&H MX *HQ
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/100216.ts
-
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸⚽ DISCOVERY ID CO (opt1)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.id.co.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸⚽ DISCOVERY ID CO (opt2)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.id.co.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸⚽ DISCOVERY ID CO (opt3)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.id.co.m3u8
-
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸⚽ DISCOVERY ID RS (opt1)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.id.rs.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸⚽ DISCOVERY ID RS (opt2)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.id.rs.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸⚽ DISCOVERY ID RS (opt3)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.id.rs.m3u8
-
-
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY ID *HD | DUAL-AUDIO
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/29546.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY ID *LQ
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/29615.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY ID *FHD
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/965.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY ID *HD
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/966.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY ID *HQ
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/1001.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY ID MX *FHD
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/100217.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY ID MX *HD
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/100218.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY ID MX *HQ
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/100219.ts
-
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸① DISCOVERY-KIDS | 1080ᴾ (01)
-http://190.93.224.42/DISCOVERY-KIDS/index.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸① DISCOVERY-KIDS | 1080ᴾ (02)
-http://190.93.224.42/DISCOVERY-KIDS/index.mpd
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸① DISCOVERY-KIDS | 1080ᴾ (03)
-http://190.93.224.42/DISCOVERY-KIDS/playlist.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸① DISCOVERY-KIDS | 1080ᴾ (04)
-http://190.93.224.42/DISCOVERY-KIDS/mono.ts
-
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸☆ DISCOVERY KIDS FHD (opt1) 
-http://mains.best:2086/3003556325/2772007/92602
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸☆ DISCOVERY KIDS FHD (opt2) 
-http://mains.services:2086/507Vej3h3S/4632273/92602
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸☆ DISCOVERY KIDS FHD (opt3) 
-http://mains.services:2086/640939802963/IDC01478!/92602
-
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸⚽ DISCOVERY KIDS MX (opt1)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.kids.mx.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸⚽ DISCOVERY KIDS MX (opt2)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.kids.mx.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸⚽ DISCOVERY KIDS MX (opt3)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.kids.mx.m3u8
-
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0pv Discovery KIDS | ˢᵈ480ᴾ (01)
-http://181.224.255.210:8001/play/a0pv/index.m3u8?hls
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0pv Discovery KIDS | ˢᵈ480ᴾ (02)
-http://181.224.255.210:8001/play/a0pv/index.m3u
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0pv Discovery KIDS | ˢᵈ480ᴾ (03)
-http://181.224.255.210:8001/play/a0pv/index.mpd
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0pv Discovery KIDS | ˢᵈ480ᴾ (04)
-http://181.224.255.210:8001/play/a0pv/index.m4s
-
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY KIDS *HD | DUAL-AUDIO
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/29549.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY KIDS *LQ
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/29622.ts
-
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸⚽ Discovery Life Channel US (opt01)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.life.channel.us.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸⚽ Discovery Life Channel US (opt02)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.life.channel.us.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸⚽ Discovery Life Channel US (opt03)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.life.channel.us.m3u8
-
-
-#EXTINF:-1,group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸☆ DISCOVERY SCIENCE FHD (opt1)
-http://mains.best:2086/3003556325/2772007/64044
-#EXTINF:-1,group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸☆ DISCOVERY SCIENCE FHD (opt2)
-http://mains.services:2086/640939802963/IDC01478!/64044
-#EXTINF:-1,group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸☆ DISCOVERY SCIENCE FHD (opt3)
-http://mains.services:2086/507Vej3h3S/4632273/64044
-
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸☆ DISCOVERY SCIENCE | 720ᴾ (opt1) 
-http://mains.best:2086/3003556325/2772007/92601
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸☆ DISCOVERY SCIENCE | 720ᴾ (opt2) 
-http://mains.services:2086/507Vej3h3S/4632273/92601
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸☆ DISCOVERY SCIENCE | 720ᴾ (opt3) 
-http://mains.services:2086/640939802963/IDC01478!/92601
-
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸⚽ DISCOVERY SCIENCE UK (opt1)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.science.uk.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸⚽ DISCOVERY SCIENCE UK (opt2)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.science.uk.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸⚽ DISCOVERY SCIENCE UK (opt3)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.science.uk.m3u8
-
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸⚽ DISCOVERY SCIENCE CO (opt1)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.science.co.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸⚽ DISCOVERY SCIENCE CO (opt2)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.science.co.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸⚽ DISCOVERY SCIENCE CO (opt3)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.science.co.m3u8
-
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0mo Discovery SCIENCE | ˢᵈ480ᴾ (01)
-http://181.224.255.210:8001/play/a0mo/index.m3u8?hls
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0mo Discovery SCIENCE | ˢᵈ480ᴾ (02)
-http://181.224.255.210:8001/play/a0mo/index.m3u
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0mo Discovery SCIENCE | ˢᵈ480ᴾ (03)
-http://181.224.255.210:8001/play/a0mo/index.mpd
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0mo Discovery SCIENCE | ˢᵈ480ᴾ (04)
-http://181.224.255.210:8001/play/a0mo/index.m4s
-
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY SCIENCE *LQ
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/29623.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY SCIENCE *FHD
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/975.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY SCIENCE *HD
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/1013.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY SCIENCE *HQ
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/1000.ts
-
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸☆ DISCOVERY THEATER | 720ᴾ (opt1) 
-http://mains.best:2086/3003556325/2772007/92600
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸☆ DISCOVERY THEATER | 720ᴾ (opt2) 
-http://mains.services:2086/507Vej3h3S/4632273/92600
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸☆ DISCOVERY THEATER | 720ᴾ (opt3) 
-http://mains.services:2086/640939802963/IDC01478!/92600
-
-
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0fc Discovery THEATER | 1080ᴾ (01)
-http://181.224.255.210:8001/play/a0fc/index.m3u8?hls
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0fc Discovery THEATER | 1080ᴾ (02)
-http://181.224.255.210:8001/play/a0fc/index.m3u
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0fc Discovery THEATER | 1080ᴾ (03)
-http://181.224.255.210:8001/play/a0fc/index.mpd
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0fc Discovery THEATER | 1080ᴾ (04)
-http://181.224.255.210:8001/play/a0fc/index.m4s
-
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY THEATER *LQ
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/29645.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY THEATER *FHD
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/974.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY THEATER *HD
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/1033.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY THEATER *HQ
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/999.ts
-
-
-
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸① DISCOVERY-TURBO | 480ᴾ (01)
-http://190.93.224.42/DISCOVERY-TURBO/index.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸① DISCOVERY-TURBO | 480ᴾ (02)
-http://190.93.224.42/DISCOVERY-TURBO/index.mpd
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸① DISCOVERY-TURBO | 480ᴾ (03)
-http://190.93.224.42/DISCOVERY-TURBO/playlist.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸① DISCOVERY-TURBO | 480ᴾ (04)
-http://190.93.224.42/DISCOVERY-TURBO/mono.ts
-
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸⚽ DISCOVERY TURBO CO (opt1)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.turbo.co.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸⚽ DISCOVERY TURBO CO (opt2)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg//discovery.turbo.co.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸⚽ DISCOVERY TURBO CO (opt3)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.turbo.co.m3u8
-
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0q2 DISCOVERY TURBO | ˢᵈ480ᴾ (01)
-http://181.224.255.210:8001/play/a0q2/index.m3u8?hls
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0q2 DISCOVERY TURBO | ˢᵈ480ᴾ (02)
-http://181.224.255.210:8001/play/a0q2/index.m3u
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0q2 DISCOVERY TURBO | ˢᵈ480ᴾ (03)
-http://181.224.255.210:8001/play/a0q2/index.mpd
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0q2 DISCOVERY TURBO | ˢᵈ480ᴾ (04)
-http://181.224.255.210:8001/play/a0q2/index.m4s
-
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY TURBO *HD | DUAL-AUDIO
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/29545.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY TURBO *LQ
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/29614.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY TURBO *FHD
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/973.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY TURBO *HD
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/1029.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY TURBO *HQ
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/998.ts
-
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸⚽ DISCOVERY WORLD CO (opt1)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.world.co.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸⚽ DISCOVERY WORLD CO (opt2)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.world.co.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸⚽ DISCOVERY WORLD CO (opt3)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.world.co.m3u8
-
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸⚽ DISCOVERY WORLD BR (opt1)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.world.br.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸⚽ DISCOVERY WORLD BR (opt2)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.world.br.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸⚽ DISCOVERY WORLD BR (opt3)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/discovery.world.br.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a087 DISCOVERY WORLD | LAT 1080ᴾ
+http://181.78.197.59:8000/play/a087/index.m3u8
 
 #EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0lt Discovery WORLD | 1080ᴾ (01)
 http://181.224.255.210:8001/play/a0lt/index.m3u8?hls
@@ -15645,17 +15213,359 @@ http://181.224.255.210:8001/play/a0lt/index.mpd
 #EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0lt Discovery WORLD | 1080ᴾ (04)
 http://181.224.255.210:8001/play/a0lt/index.m4s
 
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY WORLD *HD | DUAL-AUDIO
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY WORLD | 720ᴾ | DUAL-AUDIO
 http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/29550.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY WORLD *FHD
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY WORLD | 1080ᴾ
 http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/972.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY WORLD *HD
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY WORLD | 720ᴾ
 http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/1019.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY WORLD *HQ
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY WORLD | 386ᴾ
 http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/997.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY WORLD *LQ
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY WORLD | 206ᴾ
 http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/29624.ts
 
+
+
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0lz Discovery ANIMAL PLANET | ˢᵈ480ᴾ (01)
+http://181.224.255.210:8001/play/a0lz/index.m3u8?hls
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0lz Discovery ANIMAL PLANET | ˢᵈ480ᴾ (02)
+http://181.224.255.210:8001/play/a0lz/index.m3u
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0lz Discovery ANIMAL PLANET | ˢᵈ480ᴾ (03)
+http://181.224.255.210:8001/play/a0lz/index.mpd
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0lz Discovery ANIMAL PLANET | ˢᵈ480ᴾ (04)
+http://181.224.255.210:8001/play/a0lz/index.m4s
+
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸Ⓜ² Discovery Animal Planet | LAT 1080ᴾ
+http://15.204.246.24:8080/AnimalPlanetHD/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸Ⓜ² Discovery ANIMAL PLANET US | 720ᴾ
+http://41.205.93.154/ANIMALPLANET/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a00j DISCOVERY ANIMAL PLANET | LAT 1080ᴾ
+http://38.134.250.110:8000/play/a00j/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a033 DISCOVERY ANIMAL PLANET | LAT 480ᴾ
+http://45.171.64.30:6060/play/a033/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a017 DISCOVERY ANIMAL PLANET | LAT 1080ᴾ
+http://168.228.44.241:9997/play/a017/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/AqROJkn.png" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a02l DISCOVERY ANIMAL PLANET | LAT 720ᴾ
+http://181.78.14.26:4000/play/a02l/index.m3u8
+
+
+
+#EXTINF:-1,group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸☆ DISCOVERY FAMILY | 1080ᴾ (opt1)
+http://mains.best:2086/3003556325/2772007/64132
+#EXTINF:-1,group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸☆ DISCOVERY FAMILY | 1080ᴾ (opt2)
+http://mains.services:2086/640939802963/IDC01478!/64132
+#EXTINF:-1,group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸☆ DISCOVERY FAMILY | 1080ᴾ (opt3)
+http://mains.services:2086/507Vej3h3S/4632273/64132
+
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸☆ DISCOVERY FAMILIA | FHDᴾ (opt1) 
+http://mains.services:2086/3003556325/2772007/66566
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸☆ DISCOVERY FAMILIA | FHDᴾ (opt2) 
+http://mains.services:2086/507Vej3h3S/4632273/66566
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸☆ DISCOVERY FAMILIA | FHDᴾ (opt3) 
+http://mains.services:2086/640939802963/IDC01478!/66566 
+
+
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY FAMILIA | 1080ᴾ
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/67379.ts
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY FAMILIA | 720
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/67377.ts
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY FAMILIA | 432ᴾ
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/67378.ts
+
+
+
+
+
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸39 DISCOVERY HOME & HEALTH | LAT South 1080ᴾ
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a00l DISCOVERY H&H | LAT 1080ᴾ
+http://38.134.250.110:8000/play/a00l/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a040 DISCOVERY H&H | LAT 480ᴾ
+http://45.171.64.30:6060/play/a040/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a03k DISCOVERY H&H | LATAM 1080ᴾ
+http://45.171.64.30:6060/play/a03k/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a015 DISCOVERY H&H | LAT 1080ᴾ
+http://168.228.44.241:9997/play/a015/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/AqROJkn.png" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a02u DISCOVERY H&H | LAT 720ᴾ
+http://181.78.14.26:4000/play/a02u/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a07w DISCOVERY H&H | LAT 1080ᴾ
+http://181.78.197.59:8000/play/a07w/index.m3u8
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0st Discovery H&H | ˢᵈ480ᴾ (01)
+http://181.224.255.210:8001/play/a0st/index.m3u8?hls
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0st Discovery H&H | ˢᵈ480ᴾ (02)
+http://181.224.255.210:8001/play/a0st/index.m3u
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0st Discovery H&H | ˢᵈ480ᴾ (03)
+http://181.224.255.210:8001/play/a0st/index.mpd
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0st Discovery H&H | ˢᵈ480ᴾ (04)
+http://181.224.255.210:8001/play/a0st/index.m4s
+
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY H&H | 1080ᴾ | DUAL-AUDIO
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/29528.ts
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY H&H | 206ᴾ
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/29590.ts
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY H&H *FHD x
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/976.ts
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY H&H | 1080ᴾ
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/1032.ts
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY H&H | 386ᴾ
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/1002.ts
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY H&H MX | 1080ᴾ
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/100214.ts
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY H&H MX | 720ᴾ
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/100215.ts
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY H&H MX | 720ᴾ
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/100216.ts
+
+
+
+
+
+
+
+
+
+#EXTINF:-1 tvg-id=“Science_Channel.us" tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸Ⓜ² Discovery SCIENCE_USA | 1080ᴾ
+http://23.237.104.106:8080/USA_SCIENCE/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a007 DISCOVERY SCIENCE | LAT 480ᴾ
+http://45.171.64.30:6060/play/a007/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/AqROJkn.png" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a02w DISCOVERY SCIENCE | LAT 720ᴾ
+http://181.78.14.26:4000/play/a02w/index.m3u8
+#EXTINF:-1,group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸☆ DISCOVERY SCIENCE | 1080ᴾ (opt1)
+http://mains.best:2086/3003556325/2772007/64044
+#EXTINF:-1,group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸☆ DISCOVERY SCIENCE | 1080ᴾ (opt2)
+http://mains.services:2086/640939802963/IDC01478!/64044
+#EXTINF:-1,group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸☆ DISCOVERY SCIENCE | 1080ᴾ (opt3)
+http://mains.services:2086/507Vej3h3S/4632273/64044
+
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸☆ DISCOVERY SCIENCE | 480ᴾ (opt1) 
+http://mains.best:2086/3003556325/2772007/92601
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸☆ DISCOVERY SCIENCE | 480ᴾ (opt2) 
+http://mains.services:2086/507Vej3h3S/4632273/92601
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸☆ DISCOVERY SCIENCE | 480ᴾ (opt3) 
+http://mains.services:2086/640939802963/IDC01478!/92601
+
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0mo Discovery SCIENCE | ˢᵈ480ᴾ (01)
+http://181.224.255.210:8001/play/a0mo/index.m3u8?hls
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0mo Discovery SCIENCE | ˢᵈ480ᴾ (02)
+http://181.224.255.210:8001/play/a0mo/index.m3u
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0mo Discovery SCIENCE | ˢᵈ480ᴾ (03)
+http://181.224.255.210:8001/play/a0mo/index.mpd
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0mo Discovery SCIENCE | ˢᵈ480ᴾ (04)
+http://181.224.255.210:8001/play/a0mo/index.m4s
+
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY SCIENCE | 206ᴾ
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/29623.ts
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY SCIENCE | 1080ᴾ
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/975.ts
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY SCIENCE | 720ᴾ
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/1013.ts
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY SCIENCE | 386ᴾ
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/1000.ts
+
+
+
+
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸◉² DISCOVERY_TURBO | LAT 720ᴾ (01)
+https://streaming.onnethn.com/DISCOVERY_TURBO/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸◉² DISCOVERY_TURBO | LAT 720ᴾ (02)
+https://streaming.onnethn.com/DISCOVERY_TURBO/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸◉² DISCOVERY_TURBO | LAT 720ᴾ (03)
+https://streaming.onnethn.com/DISCOVERY_TURBO/mono.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸Ⓜ² DISCOVERY TURBO US | 720ᴾ
+http://41.205.93.154/ESPNNEWS/index.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a01y DISCOVERY TURBO | LAT 1080ᴾ
+http://38.134.250.110:8000/play/a01y/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a01y DISCOVERY TURBO | LAT 1080ᴾ
+http://38.134.250.110:8000/play/a01y/index.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a062 DISCOVERY TURBO | LAT 480ᴾ
+http://138.59.227.20:8000/play/a062/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0ci DISCOVERY TURBO | LATAM 1080ᴾ
+http://181.78.8.199:8000/play/a0ci/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/AqROJkn.png" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a02z DISCOVERY TURBO | LAT 720ᴾ
+http://181.78.14.26:4000/play/a02z/index.m3u8
+
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸① DISCOVERY-TURBO | 480ᴾ (01)
+http://190.93.224.42/DISCOVERY-TURBO/index.m3u8
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸① DISCOVERY-TURBO | 480ᴾ (02)
+http://190.93.224.42/DISCOVERY-TURBO/index.mpd
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸① DISCOVERY-TURBO | 480ᴾ (03)
+http://190.93.224.42/DISCOVERY-TURBO/playlist.m3u8
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸① DISCOVERY-TURBO | 480ᴾ (04)
+http://190.93.224.42/DISCOVERY-TURBO/mono.ts
+
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0q2 DISCOVERY TURBO | ˢᵈ480ᴾ (01)
+http://181.224.255.210:8001/play/a0q2/index.m3u8?hls
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0q2 DISCOVERY TURBO | ˢᵈ480ᴾ (02)
+http://181.224.255.210:8001/play/a0q2/index.m3u
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0q2 DISCOVERY TURBO | ˢᵈ480ᴾ (03)
+http://181.224.255.210:8001/play/a0q2/index.mpd
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0q2 DISCOVERY TURBO | ˢᵈ480ᴾ (04)
+http://181.224.255.210:8001/play/a0q2/index.m4s
+
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY TURBO | 1080ᴾ | DUAL-AUDIO
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/29545.ts
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY TURBO | 1080ᴾ
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/29614.ts
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY TURBO | 1080ᴾ
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/973.ts
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY TURBO | 1080ᴾ
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/1029.ts
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY TURBO | 1080ᴾ
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/998.ts
+
+
+
+
+
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸Ⓜ² Discovery Theater | LAT 1080ᴾ
+http://15.204.246.24:8080/DiscoveryTheaterHD/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸21 DISCOVERY THEATER | LAT South 1080ᴾ
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/21.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a03j DISCOVERY THEATER | LATAM 1080ᴾ
+http://45.171.64.30:6060/play/a03j/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a074 DISCOVERY THEATER | LAT 1080ᴾ
+http://138.59.227.20:8000/play/a074/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a07v DISCOVERY THEATER | LAT 1080ᴾ
+http://181.78.197.59:8000/play/a07v/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/AqROJkn.png" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0bj DISCOVERY THEATER | LAT 1080p
+http://181.224.200.5:2277/play/a0bj/index.m3u8
+
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸☆ DISCOVERY THEATER | 720ᴾ (opt1) 
+http://mains.best:2086/3003556325/2772007/92600
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸☆ DISCOVERY THEATER | 720ᴾ (opt2) 
+http://mains.services:2086/507Vej3h3S/4632273/92600
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸☆ DISCOVERY THEATER | 720ᴾ (opt3) 
+http://mains.services:2086/640939802963/IDC01478!/92600
+
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0fc Discovery THEATER | 1080ᴾ (01)
+http://181.224.255.210:8001/play/a0fc/index.m3u8?hls
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0fc Discovery THEATER | 1080ᴾ (02)
+http://181.224.255.210:8001/play/a0fc/index.m3u
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0fc Discovery THEATER | 1080ᴾ (03)
+http://181.224.255.210:8001/play/a0fc/index.mpd
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0fc Discovery THEATER | 1080ᴾ (04)
+http://181.224.255.210:8001/play/a0fc/index.m4s
+
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY THEATER | 206ᴾ
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/29645.ts
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY THEATER | 1080ᴾ
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/974.ts
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY THEATER | 720ᴾ
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/1033.ts
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY THEATER | 386ᴾ
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/999.ts
+
+
+
+
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸Ⓜ² Discovery Kids | LAT 1080ᴾ
+http://15.204.246.24:8080/DiscoveryKidsHD/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0ch DISCOVERY KIDS | LAT Mexico 480ᴾ
+http://38.65.175.84:8000/play/a0an/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a003 DISCOVERY KIDS | LAT 1080ᴾ
+http://38.134.250.110:8000/play/a003/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a096 DISCOVERY KIDS | LAT 1080ᴾ
+http://38.224.231.176:8000/play/a096/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a01j Discovery Kids | LAT Chile 1080ᴾ
+http://38.224.231.176:8000/play/a01j/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a03v DISCOVERY KIDS | LATAM 1080ᴾ
+http://45.171.64.30:6060/play/a03v/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/AqROJkn.png" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a00w DISCOVERY KIDS | LAT 480ᴾ
+http://181.78.14.26:4000/play/a00w/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a078 DISCOVERY KIDS | LAT 1080ᴾ
+http://181.78.197.59:8000/play/a078/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/AqROJkn.png" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a00o DISCOVERY KIDS | LAT 1080p
+http://181.224.200.5:2277/play/a00o/index.m3u8
+
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸① DISCOVERY-KIDS | 1080ᴾ (01)
+http://190.93.224.42/DISCOVERY-KIDS/index.m3u8
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸① DISCOVERY-KIDS | 1080ᴾ (02)
+http://190.93.224.42/DISCOVERY-KIDS/index.mpd
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸① DISCOVERY-KIDS | 1080ᴾ (03)
+http://190.93.224.42/DISCOVERY-KIDS/playlist.m3u8
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸① DISCOVERY-KIDS | 1080ᴾ (04)
+http://190.93.224.42/DISCOVERY-KIDS/mono.ts
+
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸☆ DISCOVERY KIDS | 1080ᴾ (opt1) 
+http://mains.best:2086/3003556325/2772007/92602
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸☆ DISCOVERY KIDS | 1080ᴾ (opt2) 
+http://mains.services:2086/507Vej3h3S/4632273/92602
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸☆ DISCOVERY KIDS | 1080ᴾ (opt3) 
+http://mains.services:2086/640939802963/IDC01478!/92602
+
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0pv Discovery KIDS | ˢᵈ480ᴾ (01)
+http://181.224.255.210:8001/play/a0pv/index.m3u8?hls
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0pv Discovery KIDS | ˢᵈ480ᴾ (02)
+http://181.224.255.210:8001/play/a0pv/index.m3u
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0pv Discovery KIDS | ˢᵈ480ᴾ (03)
+http://181.224.255.210:8001/play/a0pv/index.mpd
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a0pv Discovery KIDS | ˢᵈ480ᴾ (04)
+http://181.224.255.210:8001/play/a0pv/index.m4s
+
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY KIDS | 480ᴾ | DUAL-AUDIO
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/29549.ts
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISCOVERY KIDS | 206ᴾ
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/29622.ts
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#EXTINF:-1,tvg-logo="https://i.imgur.com/9MxlzJK.png" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",✝️ᴛʙɴᵀᵛ  🇺🇸 D 🇪🇸  ⭐🌎 ɪᴘᴛv📺DOCUMENTARY🇺🇸 🌎⭐
+https://streamer1.nexgen.bz/TBN/index.m3u8
+#EXTINF:-1,tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",✝️ᴅᴀʏsᴛᴀʀᵀᵛ  🇨🇭🙏🏻 Rᴇʟᴏᴀd Pʟᴀyʟɪsᴛ Daily 🙏🏻🇨🇭
+http://tvusa.ddns.net:25461/goulart.gus@gmail.com/8dba4cc30af060ed6c432cfb87c5735adb72681fbf9aa7add829afacd7e168ced0e8f7336b29e712e7dbfab8dcb0e15443d3b0a13f1e95c16524c37882c4e45e/436
+
+
+
+#EXTINF:-1 tvg-logo="https://image.roku.com/developer_channels/prod/b2a80f0a20fc338f22a8289f23d20d19d958470ff1b8df3845c57cbc54ec1245.png" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸☑ ᶜᴬᴺᴬᴸDuck Hunting TV | Sports
+https://main.duckhunting.playout.vju.tv/duckhuntingtv/main.m3u8
+
+#EXTINF:-1 tvg-id=“Destination_America.us" tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸Ⓜ² DESTINATION_AMERICA_USA | 1080ᴾ
+http://23.237.104.106:8080/USA_DESTINATION_AMERICA/index.m3u8
+#EXTINF:-1,group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸☆ DESTINATION AMERICA | 1080ᴾ (opt1)
+http://mains.best:2086/3003556325/2772007/64164
+#EXTINF:-1,group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸☆ DESTINATION AMERICA | 1080ᴾ (opt2)
+http://mains.best:2086/640939802963/IDC01478!/64164
+#EXTINF:-1,group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸☆ DESTINATION AMERICA | 1080ᴾ (opt3)
+http://mains.best:2086/507Vej3h3S/4632273/64164
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a00c DHE | LAT 1080ᴾ
+http://38.134.250.110:8000/play/a00c/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a034 DHE | LAT 1080ᴾ
+http://38.224.231.176:8000/play/a034/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a019 DHE | LAT 1080ᴾ
+http://168.228.44.241:9997/play/a019/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a063 DHE | LAT 480ᴾ
+http://168.228.44.241:9997/play/a063/index.m3u8
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DHE | 1080ᴾ
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/62275.ts
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DHE | 1080ᴾ
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/62276.ts
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DHE | 1080ᴾ
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/62274.ts
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a01s DISTRITO COMEDIA | LAT 1080ᴾ
+http://38.134.250.110:8000/play/a01s/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸a078 DISTRITO COMEDIA | LAT 1080ᴾ
+http://168.228.44.241:9997/play/a078/index.m3u8
+#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISTRITO COMEDIA | 1080ᴾ
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/797.ts
 
 
 
@@ -15667,40 +15577,27 @@ https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8
 #EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DW *LQ 
 http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/29625.ts
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸102 DW ES | LAT South 1080ᴾ
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/102.m3u8
 
 
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸⚽ Destination America US (opt01)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/destination.america.us.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸⚽ Destination America US (opt02)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/destination.america.us.m3u8
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸⚽ Destination America US (opt03)
-https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/destination.america.us.m3u8
 
-#EXTINF:-1,group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸☆ DESTINATION AMERICA FHD (opt1)
-http://mains.best:2086/3003556325/2772007/64164
-#EXTINF:-1,group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸☆ DESTINATION AMERICA FHD (opt2)
-http://mains.best:2086/640939802963/IDC01478!/64164
-#EXTINF:-1,group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸☆ DESTINATION AMERICA FHD (opt3)
-http://mains.best:2086/507Vej3h3S/4632273/64164
 
-#EXTINF:-1,group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸 ☆ DOG TV (opt1)
+#EXTINF:-1,group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸 ☆ DOG TV | 1080ᴾ (opt1)
 http://mains.best:2086/3003556325/2772007/480
-#EXTINF:-1,group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸 ☆ DOG TV (opt2)
+#EXTINF:-1,group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸 ☆ DOG TV | 1080ᴾ (opt2)
 http://mains.services:2086/640939802963/IDC01478!/480
-#EXTINF:-1,group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸 ☆ DOG TV (opt3)
+#EXTINF:-1,group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸 ☆ DOG TV | 1080ᴾ (opt3)
 http://mains.services:2086/507Vej3h3S/4632273/480
 
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DHE *HD
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/62275.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DHE *HQ
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/62276.ts
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DHE *FHD
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/62274.ts
 
 
-#EXTINF:-1 group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇪🇸* DISTRITO COMEDIA *FHD
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/797.ts
-
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸Ⓜ² DISCOVERY CHANNEL (Czech Republic) | 1080ᴾ
+http://88.212.15.50/live/test_discovery_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸Ⓜ² DISCOVERY ID (Czech Republic) | 1080ᴾ
+http://88.212.15.50/live/test_id_hevc_atktv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/foLICwL.png" group-title="🇺🇸🐘DOCUMENTARY🦒🇪🇸",🇺🇸Ⓜ² DISCOVERY ASIA TAIWAN | 1080ᴾ
+http://125.227.210.55:1004/VideoInput/play.ts
 
 
 
