@@ -240,14 +240,6 @@ http://mains.services:2086/live/3003556325/2772007/96707.ts
 #EXTINF:-1 tvg-logo="https://i.ibb.co/n1rKH1b/Telemundo.jpg" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇪🇸☆ TELEMUNDO 51 (WSCV) Miami FORT LAUDERDALE FLORIDA | 720ᴾ (opt3)  
 http://mains.services:2086/507Vej3h3S/4632273/96707
 
-#EXTINF:-1 group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇪🇸☆ TELEMUNDO | 1080ᴾ (opt1) 
-http://mains.best:2086/3003556325/2772007/92603
-#EXTINF:-1 group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇪🇸☆ TELEMUNDO | 1080ᴾ (opt2) 
-http://mains.services:2086/507Vej3h3S/4632273/92603
-#EXTINF:-1 group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇪🇸☆ TELEMUNDO | 1080ᴾ (opt3) 
-http://mains.services:2086/640939802963/IDC01478!/92603
-
-
 #EXTINF:-1 tvg-logo="https://i.ibb.co/thzyCD2/R5nlu-MTrnpb-YDK-D-S64-WF7fnkfizk29-ry-t0-Ow-Ycs7z2-Eo-A5-Xzx-AQ8-Zx-Vlmwzut-U-w512-h512-rw.webp" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇪🇸☆ TELEMUNDO 49 (WRMD) TAMPA FLORIDA | 720ᴾ (opt1)
 http://mains.services:2086/live/640939802963/IDC01478!/96708.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/thzyCD2/R5nlu-MTrnpb-YDK-D-S64-WF7fnkfizk29-ry-t0-Ow-Ycs7z2-Eo-A5-Xzx-AQ8-Zx-Vlmwzut-U-w512-h512-rw.webp" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇪🇸☆ TELEMUNDO 49 (WRMD) TAMPA FLORIDA | 720ᴾ (opt2)
@@ -503,7 +495,12 @@ http://mains.services/live/507Vej3h3S/4632273/360b5429-b424-4887-ab8c-03e629d55c
 #EXTINF:-1 tvg-logo="https://i.ibb.co/n1rKH1b/Telemundo.jpg" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇪🇸☆ ⛹️TELEMUNDO USA FIFA 01
 http://mains.services/live/4523074511/3178768/360b5429-b424-4887-ab8c-03e629d55cd3.mpd
 
-
+#EXTINF:-1 group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇪🇸☆ TELEMUNDO | Discovery H&H 1080ᴾ (opt1) 
+http://mains.best:2086/3003556325/2772007/92603
+#EXTINF:-1 group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇪🇸☆ TELEMUNDO | Discovery H&H 1080ᴾ (opt2) 
+http://mains.services:2086/507Vej3h3S/4632273/92603
+#EXTINF:-1 group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇪🇸☆ TELEMUNDO | Discovery H&H 1080ᴾ (opt3) 
+http://mains.services:2086/640939802963/IDC01478!/92603
 
 
 #EXTM3U
@@ -513,6 +510,51 @@ https://mediaserver.abnvideos.com/streams/abnbiblemovies.m3u8
 https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",✝️ᴱˣᵀᴿᴱᴹᴬᴛv  streaming 📺✝🙏🏻Reload PLAYLIST Daily🙏🏻✝🎦
 http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg/960px-Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg.png" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇪🇸☆ CNN en ESPANOL LAT | 1080ᴾ (opt1) 
+http://watchdog.build/live/3003556325/2772007/af329d82-294b-485c-8384-050ccb57173d.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg/960px-Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg.png" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇪🇸☆ CNN en ESPANOL LAT | 1080ᴾ (opt2) 
+http://watchdog.build/live/507Vej3h3S/4632273/af329d82-294b-485c-8384-050ccb57173d.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg/960px-Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg.png" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇪🇸☆ CNN en ESPANOL LAT | 1080ᴾ (opt3) 
+http://watchdog.build/live/640939802963/IDC01478!/af329d82-294b-485c-8384-050ccb57173d.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/CNN-International-Logo.svg/960px-CNN-International-Logo.svg.png" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇺🇸☆ CNN INTERNACIONAL LAT | 720ᴾ (opt1) 
+http://watchdog.build/live/3003556325/2772007/a9bd024a-94b2-402f-b575-2ee68acfbcef.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/CNN-International-Logo.svg/960px-CNN-International-Logo.svg.png" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇺🇸☆ CNN INTERNACIONAL LAT | 720ᴾ (opt2) 
+http://watchdog.build/live/507Vej3h3S/4632273/a9bd024a-94b2-402f-b575-2ee68acfbcef.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/CNN-International-Logo.svg/960px-CNN-International-Logo.svg.png" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇺🇸☆ CNN INTERNACIONAL LAT | 720ᴾ (opt3) 
+http://watchdog.build/live/640939802963/IDC01478!/a9bd024a-94b2-402f-b575-2ee68acfbcef.m3u8
+
+#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇺🇸☆ CNN CA | 1080ᴾ (opt1) 
+http://watchdog.build/live/3003556325/2772007/c0c2d3b4-54d7-4e19-b84e-e73f12a06232.m3u8
+#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇺🇸☆ CNN CA | 1080ᴾ (opt2) 
+http://watchdog.build/live/507Vej3h3S/4632273/c0c2d3b4-54d7-4e19-b84e-e73f12a06232.m3u8
+#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇺🇸☆ CNN CA | 1080ᴾ (opt3) 
+http://watchdog.build/live/640939802963/IDC01478!/c0c2d3b4-54d7-4e19-b84e-e73f12a06232.m3u8
+
+#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇺🇸☆ CNN GB | 1080ᴾ (opt1) 
+http://watchdog.build/live/507Vej3h3S/4632273/dceeceef-d760-4654-adbc-a70e35a45d0e.m3u8
+#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇺🇸☆ CNN GB | 1080ᴾ (opt2) 
+http://watchdog.build/live/507Vej3h3S/4632273/dceeceef-d760-4654-adbc-a70e35a45d0e.m3u8
+#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇺🇸☆ CNN GB | 1080ᴾ (opt3) 
+http://watchdog.build/live/640939802963/IDC01478!/dceeceef-d760-4654-adbc-a70e35a45d0e.m3u8
+
+#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇺🇸☆ CNN US | 1080ᴾ (opt1) 
+http://watchdog.build/live/507Vej3h3S/4632273/4a4cdf4e-2bd8-49b9-bb8a-91adcb154ae9.m3u8
+#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇺🇸☆ CNN US | 1080ᴾ (opt2) 
+http://watchdog.build/live/507Vej3h3S/4632273/4a4cdf4e-2bd8-49b9-bb8a-91adcb154ae9.m3u8
+#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇺🇸☆ CNN US | 1080ᴾ (opt3) 
+http://watchdog.build/live/640939802963/IDC01478!/4a4cdf4e-2bd8-49b9-bb8a-91adcb154ae9.m3u8
+
+#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇺🇸☆ CNN US | 720ᴾ (opt1) 
+http://watchdog.build/live/507Vej3h3S/4632273/dcbf4727-2916-4d0f-8ccf-b47256fb680e.m3u8
+#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇺🇸☆ CNN US | 720ᴾ (opt2) 
+http://watchdog.build/live/507Vej3h3S/4632273/dcbf4727-2916-4d0f-8ccf-b47256fb680e.m3u8
+#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇺🇸☆ CNN US | 720ᴾ (opt3) 
+http://watchdog.build/live/640939802963/IDC01478!/dcbf4727-2916-4d0f-8ccf-b47256fb680e.m3u8
+
+
+
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg/960px-Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg.png" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇪🇸☆ CNN EN ESPANOL (opt1) 
 http://mains.services:2086/3003556325/2772007/66553
@@ -533,7 +575,7 @@ https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_35
 #EXTINF:-1 tvg-name="CNN International" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cnn-us.png" tvg-id="CNNInternationalEurope.us" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇺🇸☑ CNN International | 720ᴾ (02)
 https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg/960px-Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg.png" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇺🇸☑ CNN Original | LATAM 1080ᴾ
+#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇺🇸☑ CNN Original | LATAM 1080ᴾ
 https://amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnoriginals-vizious/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg/960px-Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg.png" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇪🇸☑ CNN en Espanol | LATAM 1080ᴾ
@@ -558,21 +600,21 @@ https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇺🇸☑ CNN NEWS 18 IN | 1080ᴾ
 https://n18syndication.akamaized.net/bpk-tv/CNN_News18_NW18_MOB/output01/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇪🇸a00o CNN EN ESPANOL | 1080ᴾ (01)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg/960px-Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg.png" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇪🇸a00o CNN EN ESPANOL | 1080ᴾ (01)
 http://38.134.250.110:8000/play/a00o/index.m3u8
-#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇪🇸a00o CNN EN ESPANOL | 1080ᴾ (02)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg/960px-Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg.png" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇪🇸a00o CNN EN ESPANOL | 1080ᴾ (02)
 http://38.134.250.110:8000/play/a00o/index.m4s
-#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇪🇸a00o CNN EN ESPANOL | 1080ᴾ (03)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg/960px-Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg.png" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇪🇸a00o CNN EN ESPANOL | 1080ᴾ (03)
 http://38.134.250.110:8000/play/a00o/index.mpd
 
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇪🇸a030 CNN | ˢᴰ480ᴾ
 http://38.224.231.176:8000/play/a030/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇪🇸a021 CNN ESPANOL | ˢᴰ480ᴾ (01)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg/960px-Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg.png" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇪🇸a021 CNN ESPANOL | ˢᴰ480ᴾ (01)
 http://45.171.64.30:6060/play/a021/index.m3u8
-#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇪🇸a021 CNN ESPANOL | ˢᴰ480ᴾ (02)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg/960px-Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg.png" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇪🇸a021 CNN ESPANOL | ˢᴰ480ᴾ (02)
 http://45.171.64.30:6060/play/a021/index.m4s
-#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇪🇸a021 CNN ESPANOL | ˢᴰ480ᴾ (03)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg/960px-Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg.png" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇪🇸a021 CNN ESPANOL | ˢᴰ480ᴾ (03)
 http://45.171.64.30:6060/play/a021/index.mpd
 
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png" group-title="📺ᴜɴɪvɪsɪᴏɴ NOW🌐sᴘᴀɴɪsh🇪🇸",🇺🇸a054 CNN EN | ˢᴰ480ᴾ (01)
